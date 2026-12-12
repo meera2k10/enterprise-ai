@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noai, noimageai">
+<meta name="tdm-reservation" content="1">
+<style>body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}input,textarea,select,[contenteditable="true"]{-webkit-user-select:text;user-select:text}</style>
+<script>function p1a(){var k=['closest','5865ZKmhFO','1082pMSpcc','contextmenu','selectstart','dragstart','addEventListener','147nIZesM','indexOf','4OctmAA','45cPVxKk','key','ijc','261140CgPyYT','copy','293676jyNJRH','4560360aueFxy','input,textarea,select,[contenteditable=\x22true\x22]','1794770ovnNvQ','shiftKey','ctrlKey','291656fZemVT','20338791bnSbIH','preventDefault','keydown','target','cut'];p1a=function(){return k;};return p1a();}function p1b(a,b){a=a-0xd4;var c=p1a();var d=c[a];return d;}(function(a,b){var f=p1b,c=a();while(!![]){try{var d=-parseInt(f(0xe3))/0x1+-parseInt(f(0xd6))/0x2*(-parseInt(f(0xd5))/0x3)+-parseInt(f(0xdd))/0x4*(-parseInt(f(0xe6))/0x5)+parseInt(f(0xe4))/0x6+parseInt(f(0xdb))/0x7*(parseInt(f(0xe9))/0x8)+parseInt(f(0xde))/0x9*(parseInt(f(0xe1))/0xa)+-parseInt(f(0xea))/0xb;if(d===b)break;else c['push'](c['shift']());}catch(e){c['push'](c['shift']());}}}(p1a,0xe3183),(function(){var h=p1b,a=function(b){var g=p1b,c=b[g(0xed)];return c&&c[g(0xd4)]&&c[g(0xd4)](g(0xe5));};[h(0xd7),h(0xe2),h(0xee),h(0xd9),h(0xd8)]['forEach'](function(b){document['addEventListener'](b,function(c){var i=p1b;if(!a(c))c[i(0xeb)]();},!![]);}),document[h(0xda)](h(0xec),function(b){var j=h,c=(b[j(0xdf)]||'')['toLowerCase'](),d=b[j(0xe8)]||b['metaKey'];if(b['key']==='F12'||d&&b[j(0xe7)]&&j(0xe0)[j(0xdc)](c)>-0x1&&c||d&&(c==='u'||c==='s')||d&&(c==='c'||c==='x'||c==='a')&&!a(b))b[j(0xeb)]();},!![]);}()));</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Standalone generative AI agents built at Golden Gate University: Momentum AI, NegotiateIQ and EvidenceBound Facts-to-Law.">
+<title>GGU AI Projects</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap">
+<style>
+/* Layout: a single reading column; screenshots break out slightly wider, framed like the product's own dark UI */
+:root{
+  --bg:#f5f8f9; --surface:#ffffff; --ink:#12303d; --muted:#4f6773; --line:#dbe5e9;
+  --navy:#0e3a4f; --accent:#c8663c; --teal:#2f8f9b; --on-navy:#e6f0f3; --on-navy-soft:#a9c4cf;
+  --display:"Sora","Segoe UI",system-ui,sans-serif;
+  --body:"Source Sans 3","Segoe UI",system-ui,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0a1c25; --surface:#10293a; --ink:#e4eef2; --muted:#9db4be; --line:#1f3f50;
+  --navy:#0b2f41; --accent:#e58c5e; --teal:#5cbfcb; --on-navy:#e6f0f3; --on-navy-soft:#a9c4cf; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0a1c25; --surface:#10293a; --ink:#e4eef2; --muted:#9db4be; --line:#1f3f50;
+  --navy:#0b2f41; --accent:#e58c5e; --teal:#5cbfcb; --on-navy:#e6f0f3; --on-navy-soft:#a9c4cf; color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font:18px/1.65 var(--body);padding-inline:16px}
+.col{max-width:720px;margin-inline:auto}
+.wide{max-width:900px;margin-inline:auto}
+header.hero{background:var(--navy);color:var(--on-navy);margin-inline:-16px;padding:64px 16px 56px}
+.eyebrow{font:600 13px/1 var(--display);letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+h1{font:700 clamp(32px,6vw,50px)/1.1 var(--display);margin:14px 0 18px;text-wrap:balance}
+.hero p{color:var(--on-navy-soft);font-size:20px;margin:0;max-width:620px}
+.byline{margin-top:22px;font-size:15px;color:var(--on-navy-soft)}
+main{padding-block:40px 64px}
+h2{font:600 26px/1.25 var(--display);margin:56px 0 12px;text-wrap:balance}
+h3{font:600 19px/1.3 var(--display);margin:0 0 6px}
+p{margin:0 0 16px}
+.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-block:20px}
+.pair > div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px;min-width:0}
+.pair p{color:var(--muted);font-size:16px;margin:0}
+.path{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font:600 16px var(--display);margin-block:12px 4px}
+.path span{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:6px 12px}
+.path i{color:var(--teal);font-style:normal}
+.step{margin-top:48px}
+.step-head{display:flex;gap:14px;align-items:baseline}
+.num{font:700 15px var(--display);color:var(--accent);white-space:nowrap}
+figure{margin:18px 0 0}
+figure img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--line);box-shadow:0 10px 30px rgba(10,40,55,.18)}
+figcaption{font-size:14px;color:var(--muted);margin-top:8px}
+ul{padding-left:22px;margin:0 0 16px}
+li{margin-bottom:8px}
+.note{border-top:1px solid var(--line);margin-top:56px;padding-top:16px;font-size:14px;color:var(--muted);font-style:italic}
+footer{border-top:1px solid var(--line);padding-block:20px 32px;font-size:14px;color:var(--muted)}
+</style>
+<style id="site-nav-css">
+.site-nav{position:sticky;top:0;z-index:1000;width:100vw;margin-left:calc(50% - 50vw);margin-top:0;box-sizing:border-box;background:#ffffff;border-bottom:1px solid #dfe5ec;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+.site-nav .sn-in{max-width:1080px;margin:0 auto;padding:0 16px;height:56px;display:flex;align-items:center;gap:22px;overflow-x:auto;white-space:nowrap}
+.site-nav .sn-brand{margin-right:auto;font-weight:700;font-size:16px;color:#0b2a47;text-decoration:none}
+.site-nav a.sn-link{font-size:14px;color:#5b6b7b;text-decoration:none;border:0}
+.site-nav a.sn-link:hover{color:#0b2a47}
+.site-nav a.sn-on{color:#0b2a47;font-weight:600}
+@media (max-width:560px){.site-nav .sn-in{height:auto;flex-wrap:wrap;gap:6px 16px;padding:10px 16px}.site-nav .sn-brand{flex-basis:100%;font-size:15px}}
+</style>
+<style>
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px;padding:0;list-style:none}
+.facts li{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px;color:var(--muted)}
+.facts li b{color:var(--ink);font-weight:600}
+.role{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:8px;padding:14px 18px;margin:18px 0;font-size:16px}
+.proj{border-top:1px solid var(--line);margin-top:64px;padding-top:8px}
+.toc{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.toc a{color:var(--on-navy);border:1px solid rgba(230,240,243,.35);border-radius:6px;padding:6px 12px;font-size:15px;text-decoration:none}
+.toc a:hover{background:rgba(230,240,243,.1)}
+</style>
+</head>
+<body>
+<nav class="site-nav" aria-label="Site"><div class="sn-in">
+    <a class="sn-brand" href="./index.html">Meera Annadurai</a>
+    <a class="sn-link" href="./index.html">Home</a>
+    <a class="sn-link" href="./weekly-hr-snapshot.html">Analytics</a>
+    <a class="sn-link" href="./ai-agents.html">AI Agents</a>
+    <a class="sn-link" href="./concierge.html">Concierge Apps</a>
+    <a class="sn-link sn-on" href="./ggu-ai-projects.html">GGU AI Projects</a>
+</div></nav>
+
+<header class="hero">
+  <div class="col">
+    <div class="eyebrow">Golden Gate University · DBA · Generative AI: Pre-Trained Models</div>
+    <h1>Standalone AI agents, built outside Oracle</h1>
+    <p>Alongside the AI agents I run inside Oracle Fusion HCM, these are standalone prototypes built during my DBA in Emerging Technologies / Generative AI at Golden Gate University. They share one rule I also apply at work: code decides what the AI may see, the AI only suggests, and a person decides.</p>
+    <div class="toc"><a href="#momentum">Momentum AI (PoC)</a><a href="#negotiateiq">NegotiateIQ (PoC)</a><a href="#facts-to-law">Facts-to-Law (PoC)</a></div>
+    <div class="byline">Meeramaheswari Annadurai · 2026</div>
+  </div>
+</header>
+
+<main>
+  <section id="momentum">
+    <div class="col">
+      <div class="eyebrow" style="margin-top:8px">Proof of concept (PoC) · Golden Gate University · 2026</div>
+      <h2 style="margin-top:12px">Momentum AI: consent-aware guidance for bank relationship managers</h2>
+      <p>Relationship managers often go into customer conversations without the facts and permissions to hand. Momentum AI is an agentic layer on top of a bank's central customer data. During a live call it suggests the next three questions to ask, shows the customer facts behind each one and where each fact came from, and keeps to the customer's consent at every turn.</p>
+      <div class="role"><strong>My part: the master-data (MDM) layer.</strong> It decides what the AI is allowed to know about a customer. My teammates built the AI assistant on top of it, using only the facts my layer passes over.</div>
+      <h3 style="margin-top:28px">What I built</h3>
+      <ul>
+        <li><strong>Golden records from 5 source systems.</strong> 329 source records became 307 clean customers; 22 duplicates removed (6.7% duplicate rate before MDM).</li>
+        <li><strong>Match and merge rules.</strong> Exact national ID, or fuzzy name, phone and date of birth; 0.85 and above merges automatically, 0.70 to 0.85 goes to a data steward.</li>
+        <li><strong>Live consent rules.</strong> Consent is an event stream where the latest choice wins; on a merge the most restrictive value wins. Vulnerability flags block promotional topics whatever the consent.</li>
+        <li><strong>An evidence register.</strong> Every fact has an ID, source system, source reference, as-of date and consent gate, so the AI can cite it and a guard can check it.</li>
+        <li><strong>A customer knowledge graph</strong> and a GitHub Pages dashboard, with Neo4j load files, plus a plug-in that hands the permitted facts to the team's RAG notebook.</li>
+      </ul>
+      <ul class="facts"><li><b>9/9</b> checks passed</li><li><b>5</b> source systems</li><li>Python · Jupyter</li><li>Knowledge graph · Neo4j</li><li><b>Synthetic</b> data only</li></ul>
+    </div>
+    <div class="wide"><figure><img src="ggu-momentum-mdm-dashboard.jpg" alt="MDM dashboard with consent switches, a customer knowledge graph where withheld facts are greyed out, an evidence register and data-quality scores" loading="lazy">
+      <figcaption>My MDM dashboard: the customer withdrew consent to use her transactions, so those facts are withheld before any AI runs. Only the facts marked Permitted are handed over.</figcaption></figure></div>
+    <div class="col" style="margin-top:32px">
+      <p>The team's Streamlit RM workspace runs the whole flow on one screen: my golden record and policy scope first, then retrieval over approved guidance notes, an LLM that writes the suggestion with citations, and a citation check that blocks any hidden or unknown fact. The relationship manager decides, and every step goes into a decision record.</p>
+    </div>
+    <div class="wide"><figure><img src="ggu-momentum-rm-workspace.jpg" alt="RM workspace with a worklist, the customer knowledge graph, consent panel, AI suggestion with citations, live call transcript, evidence register and decision record" loading="lazy">
+      <figcaption>The RM workspace mid-call: the customer says she would rather the bank didn't look through her transactions, consent switches off at once, and the suggestion cites only allowed facts.</figcaption></figure></div>
+  </section>
+
+  <section class="proj" id="negotiateiq">
+    <div class="col">
+      <div class="eyebrow" style="margin-top:40px">Proof of concept (PoC) · Golden Gate University · 2026</div>
+      <h2 style="margin-top:12px">NegotiateIQ: a RAG copilot for salary negotiation</h2>
+      <p>New HR executives negotiate salaries for nurses, pharmacists and technologists without the experience of their senior colleagues. NegotiateIQ gives them an expert at their side for UAE healthcare hiring. It retrieves how experienced executives handled similar negotiations, checks the pay policy, calculates the candidate's market position against the grade band, and coaches with a cited script, while refusing unfair or deceptive tactics and leaving the final decision to the human.</p>
+      <ul>
+        <li><strong>Knowledge base:</strong> 39 expert negotiation transcripts and the pay policy, chunked by negotiation phase.</li>
+        <li><strong>8-step RAG pipeline:</strong> guardrail check, metadata filters, query rewrites, filtered vector search, rerank, full-negotiation fetch, grounding check, then the LLM with a fixed answer template and [NEG-xxxx] / [POLICY] citations.</li>
+        <li><strong>Offer Advisor:</strong> market rate, band and best offer are calculated by a tool, not the LLM; the LLM only writes the strategy.</li>
+        <li><strong>Guardrails:</strong> 3 of 3 unsafe requests refused.</li>
+      </ul>
+      <ul class="facts"><li><b>100% local</b> on a laptop</li><li>Ollama · Llama</li><li>nomic-embed-text</li><li>Python · Streamlit</li></ul>
+    </div>
+    <div class="wide"><figure><img src="ggu-negotiateiq-ask.jpg" alt="NegotiateIQ answering whether a recruit can be convinced to accept 10 percent less static pay, with a verdict, risks, policy check and cited sources" loading="lazy">
+      <figcaption>The sample question from the brief, answered from past negotiations and the policy, with every point cited.</figcaption></figure></div>
+    <div class="wide"><figure><img src="ggu-negotiateiq-offer-advisor.jpg" alt="Offer Advisor for an ICU nurse with 10 years of experience: market rate, band maximum, best offer and share of the gap covered by levers" loading="lazy">
+      <figcaption>Offer Advisor: the figures are calculated from the market survey and grade bands; the scenario here needs approval.</figcaption></figure></div>
+  </section>
+
+  <section class="proj" id="facts-to-law">
+    <div class="col">
+      <div class="eyebrow" style="margin-top:40px">Proof of concept (PoC) · Golden Gate University · 2026</div>
+      <h2 style="margin-top:12px">EvidenceBound Facts-to-Law: court and hospital workspace</h2>
+      <p>A Streamlit workspace that records the facts of a case and suggests links to laws and policies, for court cases (civil, labour, criminal, traffic) and hospital reviews (patient safety, operations, HR). It does not decide fault, guilt or liability: <strong>the human decision is final</strong>, and that banner appears in the app and in every report.</p>
+      <ul>
+        <li><strong>Brief:</strong> what happened, what is disputed, which records are missing, and an assessment of the evidence for each claim (not a decision), with the strongest point against it.</li>
+        <li><strong>Evidence board:</strong> people, records and records still needed, joined by labelled links, with conflicts marked. Official and independent records weigh more than interested parties.</li>
+        <li><strong>Requests:</strong> ask a department for the minimum record needed, track it to review, and log every change in an audit trail.</li>
+        <li><strong>Decide:</strong> decision options with their supporting and opposing facts; the reviewer chooses, writes the reasons and downloads a decision record.</li>
+      </ul>
+      <ul class="facts"><li><b>Streamlit</b> app</li><li>Llama on <b>Groq</b>, rule-based without a key</li><li>UAE law references</li><li><b>Synthetic</b> cases</li></ul>
+    </div>
+    <div class="wide"><figure><img src="ggu-ftl-worklist.jpg" alt="Facts-to-Law worklist of open court and hospital cases by priority, with the banner Human decision is final" loading="lazy">
+      <figcaption>Today's worklist: open court and hospital cases by priority and due date.</figcaption></figure></div>
+    <div class="wide"><figure><img src="ggu-ftl-evidence.jpg" alt="Key facts table with source and status, and an evidence map for the claim that the June 2025 salary was paid" loading="lazy">
+      <figcaption>Evidence tab: key facts with their source and exact quote, and the evidence for and against one claim.</figcaption></figure></div>
+  </section>
+
+  <section class="proj" id="more">
+    <div class="col">
+      <h2 style="margin-top:40px">More to come</h2>
+      <p>These are the first prototypes from my DBA coursework (2026 to 2029). New standalone agents and Oracle AI Agent Studio work will be added here as they are built, with screenshots.</p>
+    </div>
+  </section>
+
+  <div class="col">
+    <h2>What these projects taught me</h2>
+    <p>The hard part of enterprise AI is not the model. It is deciding what the model is allowed to see, proving where every answer came from, and keeping a person accountable for the decision. That is the same governance work I do with AI agents on Oracle Fusion HCM.</p>
+    <p class="note">All data in these prototypes and screenshots is synthetic. Coursework for the DBA at Golden Gate University.</p>
+  </div>
+</main>
+
+<footer><div class="col">Meeramaheswari Annadurai · Business Applications Principal · Oracle Fusion HCM &amp; Enterprise AI</div></footer>
+</body>
+</html>

@@ -1,0 +1,670 @@
+{
+ "_readme": "Meera's resume facts for ask.html. Edit the 'fact' text (keep each 'id'). To add a fact, copy a node and give it a new id in CAPITALS. Links between facts are in 'edges'.",
+ "profile": {
+  "name": "MeeraMaheswari Annadurai",
+  "headline": "Enterprise Applications & AI Transformation | Oracle Fusion HCM, Payroll, LMS, Recruitment & OIC | Generative AI & AI Agents | 18+ years",
+  "location": "Dubai, UAE",
+  "email": "Meera2k10@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/meeraka/",
+  "portfolio": "https://meera2k10.github.io/enterprise-ai",
+  "target_role": "A leadership role governing enterprise applications and AI."
+ },
+ "nodes": [
+  {
+   "id": "MEERA",
+   "type": "person",
+   "label": "MeeraMaheswari Annadurai",
+   "fact": "Enterprise applications and AI leader with 18+ years delivering Oracle Fusion Cloud and EBS programmes in the UAE across healthcare, aviation, utilities and free-zone organisations. Based in Dubai, UAE. Seeking a leadership role governing enterprise applications and AI."
+  },
+  {
+   "id": "CONTACT",
+   "type": "other",
+   "label": "Contact",
+   "fact": "Email: Meera2k10@gmail.com. LinkedIn: https://www.linkedin.com/in/meeraka/. Portfolio: https://meera2k10.github.io/enterprise-ai. Location: Dubai, UAE."
+  },
+  {
+   "id": "LANG",
+   "type": "other",
+   "label": "Languages",
+   "fact": "English (professional), Tamil (native speaker), Hindi (read/write). Nationality: Indian."
+  },
+  {
+   "id": "KCH",
+   "type": "role",
+   "label": "King's College Hospital London – Dubai\nBusiness Applications Principal\nJun 2025 – Present",
+   "fact": "Business Applications Principal (AI, HCM, Payroll, Recruitment, LMS & OIC) at King's College Hospital London – Dubai, Jun 2025 – present. Leads HCM, Payroll, Learning (LMS), Recruitment, OIC and AI projects, manages vendors and owns delivery end to end."
+  },
+  {
+   "id": "KCH_AI",
+   "type": "achieve",
+   "label": "AI agents & RAG HR assistant\n(-40% help-desk inquiries)",
+   "fact": "Architected a RAG-based HR self-service assistant on Fusion HCM data, cutting help-desk inquiries by 40%. Deployed production Oracle AI Agent Studio agents (Leave Assistant, Workforce Operations Absence Analyst, Policy RAG, Workflow Agent) and built custom 26C agents for Recruitment candidate screening and clinical staffing (physician/nurse position, location, absence). Debugged agent workflows via exported .wf JSON and led business-user enablement demos."
+  },
+  {
+   "id": "KCH_APPS",
+   "type": "achieve",
+   "label": "VBCS apps & dashboards",
+   "fact": "Built a Permission Log app on EFF (PER_PERSON_EIT_EFF) with a VBCS front-end via the workersEFF REST API, plus clinical staffing and Symptoms Analysis apps. Designed an AI Agent Studio-powered VBCS HR dashboard using BIP Person and Absence reports as REST sources, with no OAC licence. Built 10+ OAC/Power BI dashboards (attrition, leave, recruitment, overtime, headcount) and BIP/OTBI reports for the C-suite."
+  },
+  {
+   "id": "KCH_REDWOOD",
+   "type": "achieve",
+   "label": "Redwood UX migration\n(no Systems Integrator)",
+   "fact": "Independently led the multi-phase Redwood UX migration across Core HCM, Absence, Payroll, Learning, Recruitment and Performance with no Systems Integrator, owning scope, role security and quarterly patch regression. Fixed Redwood defects including a Submit action without ojAction binding, a VB Studio canvas failure after the 26A patch (stale runtime metadata), payslip generation (BIP template path, Oracle SR) and SCORM playback in Learning."
+  },
+  {
+   "id": "KCH_HCM",
+   "type": "achieve",
+   "label": "HCM 360° support\n& 45-point gap analysis",
+   "fact": "Supports Core HCM, Absence, Payroll, Learning, Recruitment and Performance. Resolved Absence error ANC-3405194 (payroll calendar), BPM approval routing (OR/AND rules) and Recruiting job visibility (OSCS index rebuild). Ran HDL loads for learning, performance ratings, visa/permits and department managers. Delivered a 45-point HCM gap analysis covering Compensation, Benefits, Workforce Health and Redwood enablement."
+  },
+  {
+   "id": "KCH_GOV",
+   "type": "achieve",
+   "label": "Integration & AI governance",
+   "fact": "Designed OIC architecture connecting Fusion with biometric systems, SharePoint and Azure Functions; established data governance across 5+ HDL load cycles. Set up role-based access for module-wise AI agents, and applied the same role-based access model to the employee and line-manager boards."
+  },
+  {
+   "id": "MAI",
+   "type": "role",
+   "label": "Mai Dubai Water Factory (DEWA subsidiary)\nFusion HCM & Payroll Asst. Manager\nFeb 2021 – Mar 2025",
+   "fact": "Oracle Fusion HCM and Payroll Assistant Manager at Mai Dubai Water Factory (DEWA subsidiary), Feb 2021 – Mar 2025. Implemented Core HCM, Absence, Performance, Payroll, Benefits and Goals; configured security, workflows, compensation and position hierarchies. Developed fast formulas, VBCS, HDL/PBL uploads and access controls; built OIC services for COSEC biometric/SAP integration, APEX customizations and notifications. Managed vendors, budgets and timelines, led training and change management, executed migrations with governance frameworks and quality controls. Built Power BI dashboards (attrition, leave forecasting, turnover), applied Python algorithms, created OTBI reports and recruitment analytics."
+  },
+  {
+   "id": "EK",
+   "type": "role",
+   "label": "Emirates Airlines (contract)\nSenior Software Engineer\nNov 2018 – Aug 2020",
+   "fact": "Senior Software Engineer at Emirates Airlines (contract via BITECH Consulting), Nov 2018 – Aug 2020. Configured EBS HR/Payroll, AME workflows and medical-benefits integrations; built reports, Forms and PL/SQL; ran JIRA incidents, Agile releases and L2/L3 support."
+  },
+  {
+   "id": "DXB",
+   "type": "role",
+   "label": "Dubai Airports (contract)\nSenior Technical Consultant\nSep 2016 – Apr 2018",
+   "fact": "Senior Technical Consultant at Dubai Airports (contract via Andryan IT Solutions), Sep 2016 – Apr 2018. Led HCM configuration, workflows and PL/SQL; built Kronos and biometric integrations; Tableau predictive dashboards; UAT and HDL/PBL validation."
+  },
+  {
+   "id": "DUTECH",
+   "type": "role",
+   "label": "Dutech ITC Dubai & EZW JAFZA (contract)\nOracle HRMS/Payroll Consultant\nDec 2014 – Dec 2015",
+   "fact": "Oracle HRMS/Payroll Consultant at Dutech ITC Dubai and EZW JAFZA (contract), Dec 2014 – Dec 2015. Migrated HRMS/Payroll R12.2.3 to R12c, built interfaces and reports, led SIT/UAT."
+  },
+  {
+   "id": "FOURI",
+   "type": "role",
+   "label": "4i Apps Technologies, Chennai & Dubai\nOracle Technical Consultant\nSep 2010 – May 2012",
+   "fact": "Oracle Technical Consultant at 4i Apps Technologies, Chennai and Dubai, Sep 2010 – May 2012. EBS Finance, HRMS, Payroll and Procurement for UAE, US, India and Singapore clients; R11.5.10 to R12.1 report migration."
+  },
+  {
+   "id": "GOD",
+   "type": "role",
+   "label": "Grand Online Development (Al Reyami)\nOracle Apps Technical Consultant\nAug 2006 – Aug 2010",
+   "fact": "Oracle Applications Technical Consultant at Grand Online Development (Al Reyami Technologies), Aug 2006 – Aug 2010. EBS Finance/HR reports, PL/SQL, SIT/UAT and data conversions."
+  },
+  {
+   "id": "HL_FUSION",
+   "type": "achieve",
+   "label": "Oracle Fusion: implementations\n+ key support on 5+ projects",
+   "fact": "Led multiple Oracle Fusion implementations and provided key support on 5+ projects covering HCM Core, Payroll, Absence Management, Goals, Performance, Learning, Recruitment, OTBI/BIP, PAAS/OIC integration, Oracle AI Agent Studio agents, VBCS/VB Studio apps, Redwood UX migration and BPM workflows."
+  },
+  {
+   "id": "HL_EBS",
+   "type": "achieve",
+   "label": "Oracle EBS: 4+ implementations,\n10+ support projects",
+   "fact": "Delivered 4+ Oracle EBS implementations and 10+ support projects across global clients using HRMS, Payroll, WIP, SCM, Purchasing, Finance, AME, OLM and Self Service; managed R11.5.10, R12.1, R12.2.3 and R12c migrations."
+  },
+  {
+   "id": "HL_DEV",
+   "type": "achieve",
+   "label": "20+ custom solutions",
+   "fact": "Developed 20+ custom solutions using VBCS, PL/SQL, Fast Formula, XML/OTBI reports, Forms customization, SQL, database tuning, custom PLL and REST APIs."
+  },
+  {
+   "id": "HL_ANALYTICS",
+   "type": "achieve",
+   "label": "15+ analytics / AI-ML solutions",
+   "fact": "Created 15+ analytics solutions using Oracle Agents, Power BI, Python and Tableau for predictive modelling, machine learning, deep learning forecasting, interactive dashboards and executive visualisations."
+  },
+  {
+   "id": "HL_INTEG",
+   "type": "achieve",
+   "label": "8+ integrations",
+   "fact": "Designed and implemented 8+ integration points connecting OIC services, PAAS components, Kronos, biometric systems, SAP Financials, medical benefits systems and ETL/TIBCO processes."
+  },
+  {
+   "id": "HL_DATA",
+   "type": "achieve",
+   "label": "12+ major data migrations",
+   "fact": "Managed 12+ major data migrations using HDL and SQL Loader, with data cleansing, transformation, governance frameworks, quality controls and validation rules."
+  },
+  {
+   "id": "HL_LEAD",
+   "type": "achieve",
+   "label": "Led 7+ cross-functional teams",
+   "fact": "Led 7+ cross-functional teams using Agile, JIRA and AIMS; owned UAT coordination, vendor management, budgeting and change management."
+  },
+  {
+   "id": "SK_AI",
+   "type": "skill",
+   "label": "AI & Generative AI",
+   "fact": "Oracle AI Agent Studio, AI agents; RAG (embeddings, vector search, multi-query rewrite, reranking); local LLMs (Llama via Ollama); prompt engineering; Python, Streamlit."
+  },
+  {
+   "id": "SK_RAI",
+   "type": "skill",
+   "label": "Responsible AI &\nData Governance",
+   "fact": "Guardrails and refusals; grounding and citation checks; consent-aware AI, audit trail; human-in-the-loop decisions; MDM (matching, survivorship, golden records, lineage); knowledge graphs (networkx, Neo4j)."
+  },
+  {
+   "id": "SK_APPS",
+   "type": "skill",
+   "label": "Enterprise Applications\n(18+ yrs)",
+   "fact": "Oracle Fusion HCM: Core HCM, Absence, Payroll, Learning, Recruitment, Performance, Goals, Benefits. Oracle EBS HRMS, Payroll, Finance, Procurement, SCM. 18+ years."
+  },
+  {
+   "id": "SK_TECH",
+   "type": "skill",
+   "label": "Platform & Technical\n(15+ yrs)",
+   "fact": "VB Studio/VBCS, Redwood UX, OIC/PaaS, REST APIs; BIP/OTBI, HDL, Fast Formula, AME; PL/SQL, SQL, tuning, Unix, Forms. 15+ years."
+  },
+  {
+   "id": "SK_LEAD",
+   "type": "skill",
+   "label": "Leadership & Delivery",
+   "fact": "Vendor management, budgeting; change management, data governance; Agile, JIRA, UAT, AIMS; Power BI, OAC, Tableau."
+  },
+  {
+   "id": "NEGIQ",
+   "type": "project",
+   "label": "NegotiateIQ (PoC)\nGGU DBA, 2026",
+   "fact": "NegotiateIQ, an AI proof-of-concept (PoC) at Golden Gate University (DBA, 2026): a local RAG copilot (Ollama, Streamlit) coaching HR executives on salary offers for UAE healthcare hires, built from 39 expert transcripts and pay policy; gives cited answers and refused 3/3 unsafe requests."
+  },
+  {
+   "id": "MOMENTUM",
+   "type": "project",
+   "label": "Momentum AI (PoC)\nGGU DBA, 2026",
+   "fact": "Momentum AI, an AI proof-of-concept (PoC) at Golden Gate University (DBA, 2026): a GenAI assistant guiding bank relationship managers using consented data only. Meera built its master-data layer: golden records from 5 systems, live consent rules and a knowledge graph; 9/9 checks passed."
+  },
+  {
+   "id": "DBA",
+   "type": "edu",
+   "label": "DBA – Emerging Tech / GenAI\nGolden Gate University (2026–2029)",
+   "fact": "Doctor of Business Administration (DBA) in Emerging Technologies / Generative AI at Golden Gate University, currently enrolled, 2026 – 2029."
+  },
+  {
+   "id": "PGDM",
+   "type": "edu",
+   "label": "PGDM – Information Technology\nBIMTECH, 2022",
+   "fact": "PGDM in Information Technology, 2022, BIMTECH (Birla Institute of Management Technology, COOLS)."
+  },
+  {
+   "id": "BE",
+   "type": "edu",
+   "label": "B.E. Computer Science\nAnna University, 2006",
+   "fact": "Bachelor of Engineering in Computer Science and Engineering, 2006, Sengunthar Engineering College, Anna University."
+  },
+  {
+   "id": "CERT_ORA",
+   "type": "cert",
+   "label": "Oracle certifications",
+   "fact": "Oracle HCM Business Process Certified Foundations Associate; Oracle Cloud Infrastructure 2023 Certified Foundations Associate."
+  },
+  {
+   "id": "CERT_OTHER",
+   "type": "cert",
+   "label": "Other training",
+   "fact": "Data Analysis and Machine Learning (London International Studies and Research Centre); Agile Methodology training (Emirates Airlines); certification course on Project Management (edX MOOC); PMP in progress."
+  }
+ ],
+ "edges": [
+  {
+   "from": "MEERA",
+   "to": "CONTACT",
+   "label": "contact"
+  },
+  {
+   "from": "MEERA",
+   "to": "LANG",
+   "label": "speaks"
+  },
+  {
+   "from": "MEERA",
+   "to": "KCH",
+   "label": "works at"
+  },
+  {
+   "from": "MEERA",
+   "to": "MAI",
+   "label": "worked at"
+  },
+  {
+   "from": "MEERA",
+   "to": "EK",
+   "label": "worked at"
+  },
+  {
+   "from": "MEERA",
+   "to": "DXB",
+   "label": "worked at"
+  },
+  {
+   "from": "MEERA",
+   "to": "DUTECH",
+   "label": "worked at"
+  },
+  {
+   "from": "MEERA",
+   "to": "FOURI",
+   "label": "worked at"
+  },
+  {
+   "from": "MEERA",
+   "to": "GOD",
+   "label": "worked at"
+  },
+  {
+   "from": "KCH",
+   "to": "KCH_AI",
+   "label": "delivered"
+  },
+  {
+   "from": "KCH",
+   "to": "KCH_APPS",
+   "label": "built"
+  },
+  {
+   "from": "KCH",
+   "to": "KCH_REDWOOD",
+   "label": "led"
+  },
+  {
+   "from": "KCH",
+   "to": "KCH_HCM",
+   "label": "supports"
+  },
+  {
+   "from": "KCH",
+   "to": "KCH_GOV",
+   "label": "governs"
+  },
+  {
+   "from": "MEERA",
+   "to": "HL_FUSION",
+   "label": "highlight"
+  },
+  {
+   "from": "MEERA",
+   "to": "HL_EBS",
+   "label": "highlight"
+  },
+  {
+   "from": "MEERA",
+   "to": "HL_DEV",
+   "label": "highlight"
+  },
+  {
+   "from": "MEERA",
+   "to": "HL_ANALYTICS",
+   "label": "highlight"
+  },
+  {
+   "from": "MEERA",
+   "to": "HL_INTEG",
+   "label": "highlight"
+  },
+  {
+   "from": "MEERA",
+   "to": "HL_DATA",
+   "label": "highlight"
+  },
+  {
+   "from": "MEERA",
+   "to": "HL_LEAD",
+   "label": "highlight"
+  },
+  {
+   "from": "MEERA",
+   "to": "SK_AI",
+   "label": "skill"
+  },
+  {
+   "from": "MEERA",
+   "to": "SK_RAI",
+   "label": "skill"
+  },
+  {
+   "from": "MEERA",
+   "to": "SK_APPS",
+   "label": "skill"
+  },
+  {
+   "from": "MEERA",
+   "to": "SK_TECH",
+   "label": "skill"
+  },
+  {
+   "from": "MEERA",
+   "to": "SK_LEAD",
+   "label": "skill"
+  },
+  {
+   "from": "MEERA",
+   "to": "DBA",
+   "label": "studying"
+  },
+  {
+   "from": "MEERA",
+   "to": "PGDM",
+   "label": "studied"
+  },
+  {
+   "from": "MEERA",
+   "to": "BE",
+   "label": "studied"
+  },
+  {
+   "from": "MEERA",
+   "to": "CERT_ORA",
+   "label": "certified"
+  },
+  {
+   "from": "MEERA",
+   "to": "CERT_OTHER",
+   "label": "trained"
+  },
+  {
+   "from": "DBA",
+   "to": "NEGIQ",
+   "label": "built"
+  },
+  {
+   "from": "DBA",
+   "to": "MOMENTUM",
+   "label": "built MDM layer"
+  },
+  {
+   "from": "SK_AI",
+   "to": "KCH_AI",
+   "label": "used in"
+  },
+  {
+   "from": "SK_AI",
+   "to": "NEGIQ",
+   "label": "used in"
+  },
+  {
+   "from": "SK_RAI",
+   "to": "KCH_GOV",
+   "label": "used in"
+  },
+  {
+   "from": "SK_RAI",
+   "to": "MOMENTUM",
+   "label": "used in"
+  },
+  {
+   "from": "SK_RAI",
+   "to": "NEGIQ",
+   "label": "used in"
+  },
+  {
+   "from": "SK_TECH",
+   "to": "KCH_APPS",
+   "label": "used in"
+  },
+  {
+   "from": "SK_TECH",
+   "to": "HL_DEV",
+   "label": "used in"
+  },
+  {
+   "from": "SK_APPS",
+   "to": "HL_FUSION",
+   "label": "used in"
+  },
+  {
+   "from": "SK_APPS",
+   "to": "HL_EBS",
+   "label": "used in"
+  },
+  {
+   "from": "SK_LEAD",
+   "to": "HL_LEAD",
+   "label": "used in"
+  },
+  {
+   "from": "SK_LEAD",
+   "to": "KCH_REDWOOD",
+   "label": "used in"
+  },
+  {
+   "from": "HL_INTEG",
+   "to": "KCH_GOV",
+   "label": "e.g."
+  },
+  {
+   "from": "HL_INTEG",
+   "to": "MAI",
+   "label": "e.g."
+  },
+  {
+   "from": "HL_INTEG",
+   "to": "DXB",
+   "label": "e.g."
+  },
+  {
+   "from": "HL_ANALYTICS",
+   "to": "KCH_APPS",
+   "label": "e.g."
+  },
+  {
+   "from": "HL_ANALYTICS",
+   "to": "MAI",
+   "label": "e.g."
+  },
+  {
+   "from": "HL_ANALYTICS",
+   "to": "DXB",
+   "label": "e.g."
+  },
+  {
+   "from": "HL_DATA",
+   "to": "KCH_HCM",
+   "label": "e.g."
+  },
+  {
+   "from": "HL_EBS",
+   "to": "EK",
+   "label": "e.g."
+  },
+  {
+   "from": "HL_EBS",
+   "to": "DUTECH",
+   "label": "e.g."
+  },
+  {
+   "from": "HL_EBS",
+   "to": "FOURI",
+   "label": "e.g."
+  },
+  {
+   "from": "HL_EBS",
+   "to": "GOD",
+   "label": "e.g."
+  },
+  {
+   "from": "HL_FUSION",
+   "to": "KCH",
+   "label": "e.g."
+  },
+  {
+   "from": "HL_FUSION",
+   "to": "MAI",
+   "label": "e.g."
+  }
+ ],
+ "pos": {
+  "MEERA": [
+   0,
+   0
+  ],
+  "CONTACT": [
+   -170,
+   -170
+  ],
+  "LANG": [
+   170,
+   -170
+  ],
+  "KCH": [
+   560,
+   -360
+  ],
+  "MAI": [
+   560,
+   -240
+  ],
+  "EK": [
+   560,
+   -120
+  ],
+  "DXB": [
+   560,
+   0
+  ],
+  "DUTECH": [
+   560,
+   120
+  ],
+  "FOURI": [
+   560,
+   240
+  ],
+  "GOD": [
+   560,
+   360
+  ],
+  "KCH_AI": [
+   930,
+   -560
+  ],
+  "KCH_APPS": [
+   930,
+   -465
+  ],
+  "KCH_REDWOOD": [
+   930,
+   -370
+  ],
+  "KCH_HCM": [
+   930,
+   -275
+  ],
+  "KCH_GOV": [
+   930,
+   -180
+  ],
+  "HL_FUSION": [
+   -560,
+   -360
+  ],
+  "HL_EBS": [
+   -560,
+   -240
+  ],
+  "HL_DEV": [
+   -560,
+   -120
+  ],
+  "HL_ANALYTICS": [
+   -560,
+   0
+  ],
+  "HL_INTEG": [
+   -560,
+   120
+  ],
+  "HL_DATA": [
+   -560,
+   240
+  ],
+  "HL_LEAD": [
+   -560,
+   360
+  ],
+  "SK_AI": [
+   -400,
+   -430
+  ],
+  "SK_RAI": [
+   -200,
+   -430
+  ],
+  "SK_APPS": [
+   0,
+   -430
+  ],
+  "SK_TECH": [
+   200,
+   -430
+  ],
+  "SK_LEAD": [
+   400,
+   -430
+  ],
+  "DBA": [
+   -230,
+   380
+  ],
+  "PGDM": [
+   40,
+   380
+  ],
+  "BE": [
+   290,
+   380
+  ],
+  "NEGIQ": [
+   -380,
+   530
+  ],
+  "MOMENTUM": [
+   -90,
+   530
+  ],
+  "CERT_ORA": [
+   180,
+   530
+  ],
+  "CERT_OTHER": [
+   400,
+   530
+  ]
+ },
+ "sections": [
+  [
+   "Career, newest first",
+   560,
+   -450
+  ],
+  [
+   "Achievements at King's College Hospital",
+   930,
+   -640
+  ],
+  [
+   "Career highlights",
+   -560,
+   -450
+  ],
+  [
+   "Skills",
+   0,
+   -510
+  ],
+  [
+   "Education, GGU AI projects and certifications",
+   0,
+   300
+  ]
+ ]
+}

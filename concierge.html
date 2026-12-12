@@ -63,6 +63,23 @@ footer{border-top:1px solid var(--line);padding-block:20px 32px;font-size:14px;c
 .site-nav a.sn-on{color:#0b2a47;font-weight:600}
 @media (max-width:560px){.site-nav .sn-in{height:auto;flex-wrap:wrap;gap:6px 16px;padding:10px 16px}.site-nav .sn-brand{flex-basis:100%;font-size:15px}}
 </style>
+<style id="mock-css">
+.mock{border:1px solid var(--line,#dbe5e9);border-radius:12px;background:var(--surface,#fff);padding:16px;font-size:14px;line-height:1.45;box-shadow:0 6px 20px rgba(10,40,55,.08)}
+.mock .mh{font-weight:600;font-size:12px;letter-spacing:.1em;text-transform:uppercase;opacity:.7;margin-bottom:10px}
+.mock .u{margin:6px 0 6px auto;max-width:80%;background:#e8f0f4;color:#12303d;border-radius:10px 10px 2px 10px;padding:7px 10px;width:fit-content}
+.mock .a{margin:6px auto 6px 0;max-width:88%;background:#f6efe9;color:#12303d;border-radius:10px 10px 10px 2px;padding:7px 10px;width:fit-content}
+.mock .chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}.mock .chips span{border:1px solid #c9d6dc;border-radius:999px;padding:2px 9px;font-size:12px}
+.mock .btn{display:inline-block;background:#0e3a4f;color:#fff;border-radius:6px;padding:3px 10px;font-size:12px;margin-top:6px}
+.mflow{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 0;padding:0;list-style:none;counter-reset:m}
+.mflow li{counter-increment:m;flex:1 1 140px;border:1px solid var(--line,#dbe5e9);border-top:3px solid #2f8f9b;border-radius:8px;padding:8px 10px;font-size:14px;background:var(--surface,#fff);margin:0}
+.mflow li::before{content:counter(m) ". ";font-weight:700;color:#2f8f9b}
+.mflow li.h{border-top-color:#c8663c}.mflow li.h::before{color:#c8663c}
+.wire{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.wire div{border:1px dashed #9fb4bd;border-radius:8px;padding:12px;font-size:14px;color:inherit}
+.wire div b{display:block;margin-bottom:4px}
+.wire .full{grid-column:1/-1;border-style:solid;border-left:4px solid #c8663c}
+.mcap{font-size:13px;opacity:.75;margin-top:8px}
+</style>
 </head>
 <body>
 <nav class="site-nav" aria-label="Site"><div class="sn-in">
@@ -94,13 +111,7 @@ footer{border-top:1px solid var(--line);padding-block:20px 32px;font-size:14px;c
       <div><div class="eyebrow">For every employee</div><h3 style="margin-top:10px">Employee Concierge</h3><p>What needs your attention, what is waiting on someone else, and how your leave has been used this year.</p></div>
       <div><div class="eyebrow">For people managers</div><h3 style="margin-top:10px">Manager Concierge</h3><p>A team snapshot, priority actions, upcoming absences, plus talent, pay and retention risk.</p></div>
     </div>
-    <p>Both sit next to the existing agents on the Fusion Home page, so there is nothing new to learn:</p>
-    <div class="path"><span>Home</span><i>›</i><span>HCM Agents tab</span><i>›</i><span>Apps</span></div>
-  </div>
-
-  <div class="wide">
-    <figure><img src="1-home-agent-apps.jpg" alt="Fusion Home page with the HCM Agents tab open, showing the Employee Dashboard and Manager Dashboard app tiles" loading="lazy">
-    <figcaption>The two Agent Apps on the HCM Agents tab.</figcaption></figure>
+    <p>Both sit next to the existing agents on the Fusion Home page, so there is nothing new to learn.</p>
   </div>
 
   <div class="col"><h2>How it works</h2></div>
@@ -110,7 +121,7 @@ footer{border-top:1px solid var(--line);padding-block:20px 32px;font-size:14px;c
       <div class="step-head"><span class="num">Step 1</span><h3>Employee: start with the AI summary</h3></div>
       <p>The workspace opens with a plain-English summary of where you stand. <strong>Needs your attention</strong> lists the courses and journey tasks waiting on you, each with where to go next. <strong>In progress</strong> shows requests waiting on someone else, such as leave awaiting approval.</p>
     </div>
-    <div class="wide"><figure><img src="2-employee-concierge.jpg" alt="Employee Concierge with an AI summary, a Needs your attention list of courses and journeys, and leave requests awaiting approval" loading="lazy"></figure></div>
+    <div class="wide"><figure><div class="mock"><div class="mh">Employee Concierge</div><div class="wire"><div class="full"><b>AI summary</b>One paragraph: where you stand today</div><div class=""><b>Needs your attention</b>Courses and journey tasks waiting on you, with where to go next</div><div class=""><b>In progress</b>Requests waiting on someone else, such as leave awaiting approval</div></div></div><figcaption>Layout of the Employee Concierge (illustration).</figcaption></figure></div>
   </section>
 
   <section class="step">
@@ -118,7 +129,7 @@ footer{border-top:1px solid var(--line);padding-block:20px 32px;font-size:14px;c
       <div class="step-head"><span class="num">Step 2</span><h3>Employee: check your leave</h3></div>
       <p>Scroll down for your monthly leave pattern and leave by absence type for the year, built from approved and completed absences, with key insights in days or hours.</p>
     </div>
-    <div class="wide"><figure><img src="3-employee-leave-insights.jpg" alt="Charts of monthly leave pattern and leave taken by absence type, with key insights" loading="lazy"></figure></div>
+    <div class="wide"><figure><div class="mock"><div class="mh">Employee Concierge · Leave</div><div class="wire"><div class=""><b>Monthly leave pattern</b>Chart from approved and completed absences</div><div class=""><b>Leave by absence type</b>This year, in days or hours</div><div class=""><b>Key insights</b>Short AI-written notes</div></div></div><figcaption>Leave section (illustration).</figcaption></figure></div>
   </section>
 
   <section class="step">
@@ -126,7 +137,7 @@ footer{border-top:1px solid var(--line);padding-block:20px 32px;font-size:14px;c
       <div class="step-head"><span class="num">Step 3</span><h3>Manager: get the team snapshot</h3></div>
       <p>For managers, the AI writes a short narrative of the team: size, roles, grades, tenure and location. Alongside it are priority actions, a one-click reminder to the team, pending items and upcoming absences for planning cover.</p>
     </div>
-    <div class="wide"><figure><img src="4-manager-concierge.jpg" alt="Manager Concierge Workspace with an AI team summary, activity insights, upcoming absences and priority actions" loading="lazy"></figure></div>
+    <div class="wide"><figure><div class="mock"><div class="mh">Manager Concierge</div><div class="wire"><div class="full"><b>AI team summary</b>Size, roles, grades, tenure and location</div><div class=""><b>Priority actions</b>With a one-click reminder to the team</div><div class=""><b>Pending items</b>Approvals waiting on the manager</div><div class=""><b>Upcoming absences</b>For planning cover</div></div></div><figcaption>Layout of the Manager Concierge (illustration).</figcaption></figure></div>
   </section>
 
   <section class="step">
@@ -134,7 +145,7 @@ footer{border-top:1px solid var(--line);padding-block:20px 32px;font-size:14px;c
       <div class="step-head"><span class="num">Step 4</span><h3>Manager: go deeper on talent and pay</h3></div>
       <p>Annual pay and retention risk for each person, plus performance rating and impact of loss. Any card expands to full screen.</p>
     </div>
-    <div class="wide"><figure><img src="5-manager-talent-compensation.jpg" alt="Compensation table with annual pay and High or Low retention risk, and a talent table with performance rating and impact of loss" loading="lazy"></figure></div>
+    <div class="wide"><figure><div class="mock"><div class="mh">Manager Concierge · Talent and pay</div><div class="wire"><div class=""><b>Compensation</b>Annual pay and retention risk per person</div><div class=""><b>Talent</b>Performance rating and impact of loss</div><div class=""><b>Any card</b>Expands to full screen</div></div></div><figcaption>Talent and pay section (illustration).</figcaption></figure></div>
   </section>
 
   <div class="col">
@@ -153,7 +164,7 @@ footer{border-top:1px solid var(--line);padding-block:20px 32px;font-size:14px;c
     <p>AI in HR isn't only about answering questions. It is about deciding what someone needs to see today and saying it in one sentence. Moving from a chat agent to a proactive workspace changes the question from "what can I ask?" to "what should I do next?".</p>
     <p>If you're building with Oracle AI Agent Studio, I'd like to hear how you're approaching Agent Apps.</p>
 
-    <p class="note">Names, organisation, pay and location details in the screenshots are fictional (AI-generated) for illustration only.</p>
+    <p class="note">The illustrations are simplified diagrams, not screenshots of any organisation’s system.</p>
   </div>
 </main>
 

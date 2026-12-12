@@ -64,14 +64,25 @@ footer{border-top:1px solid var(--line);padding-block:20px 32px;font-size:14px;c
 @media (max-width:560px){.site-nav .sn-in{height:auto;flex-wrap:wrap;gap:6px 16px;padding:10px 16px}.site-nav .sn-brand{flex-basis:100%;font-size:15px}}
 </style>
 <style>
-.facts{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px;padding:0;list-style:none}
-.facts li{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px;color:var(--muted)}
-.facts li b{color:var(--ink);font-weight:600}
-.role{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:8px;padding:14px 18px;margin:18px 0;font-size:16px}
-.proj{border-top:1px solid var(--line);margin-top:64px;padding-top:8px}
 .toc{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
 .toc a{color:var(--on-navy);border:1px solid rgba(230,240,243,.35);border-radius:6px;padding:6px 12px;font-size:15px;text-decoration:none}
 .toc a:hover{background:rgba(230,240,243,.1)}
+.proj{margin-top:72px}
+.proj:first-of-type{margin-top:8px}
+.lede{font-size:19px}
+.role{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:8px;padding:12px 16px;margin:14px 0 0;font-size:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:22px}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 20px;min-width:0}
+.box h4{font:600 13px/1.35 var(--display);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
+.box p,.box li{font-size:16px;color:var(--ink)}
+.box ul{margin:0;padding-left:18px}.box li{margin-bottom:6px}
+.box p{margin:0 0 8px}
+.muted{color:var(--muted)!important;font-size:14px!important}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin-top:22px;list-style:none;padding:0;counter-reset:s}
+.flow li{counter-increment:s;flex:1 1 130px;background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--teal);border-radius:8px;padding:10px 12px;font-size:15px;margin:0}
+.flow li::before{content:counter(s);display:block;font:700 13px var(--display);color:var(--teal);margin-bottom:4px}
+.flow li.human{border-top-color:var(--accent)}.flow li.human::before{color:var(--accent)}
+.tag{display:inline-block;font-size:13px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:2px 10px;margin:4px 6px 0 0}
 </style>
 </head>
 <body>
@@ -83,95 +94,75 @@ footer{border-top:1px solid var(--line);padding-block:20px 32px;font-size:14px;c
     <a class="sn-link" href="./concierge.html">Concierge Apps</a>
     <a class="sn-link sn-on" href="./ai-projects.html">AI Projects</a>
 </div></nav>
-
 <header class="hero">
   <div class="col">
     <div class="eyebrow">AI Projects · Individual PoCs</div>
     <h1>Standalone AI agents, built outside Oracle</h1>
-    <p>Alongside the AI agents I run inside Oracle Fusion HCM, these are standalone proof-of-concept (PoC) agents. They share one rule I also apply at work: code decides what the AI may see, the AI only suggests, and a person decides.</p>
+    <p>Alongside the AI agents I run inside Oracle Fusion HCM, these are standalone proof-of-concept (PoC) agents. Each one follows the rule I apply at work: code decides what the AI may see, the AI only suggests, and a person decides.</p>
     <div class="toc"><a href="#negotiateiq">NegotiateIQ</a><a href="#momentum">Momentum AI</a><a href="#facts-to-law">Facts-to-Law</a></div>
     <div class="byline">Meeramaheswari Annadurai · 2026</div>
   </div>
 </header>
-
 <main>
-  <section id="momentum">
-    <div class="col">
-      <div class="eyebrow" style="margin-top:8px">PoC · 2026</div>
-      <h2 style="margin-top:12px">Momentum AI: consent-aware guidance for bank relationship managers</h2>
-      <p>Relationship managers often go into customer conversations without the facts and permissions to hand. Momentum AI is an agentic layer on top of a bank's central customer data. During a live call it suggests the next three questions to ask, shows the customer facts behind each one and where each fact came from, and keeps to the customer's consent at every turn.</p>
-      <div class="role"><strong>My part: the master-data (MDM) layer.</strong> It decides what the AI is allowed to know about a customer. My teammates built the AI assistant on top of it, using only the facts my layer passes over.</div>
-      <h3 style="margin-top:28px">What I built</h3>
-      <ul>
-        <li><strong>Golden records from 5 source systems.</strong> 329 source records became 307 clean customers; 22 duplicates removed (6.7% duplicate rate before MDM).</li>
-        <li><strong>Match and merge rules.</strong> Exact national ID, or fuzzy name, phone and date of birth; 0.85 and above merges automatically, 0.70 to 0.85 goes to a data steward.</li>
-        <li><strong>Live consent rules.</strong> Consent is an event stream where the latest choice wins; on a merge the most restrictive value wins. Vulnerability flags block promotional topics whatever the consent.</li>
-        <li><strong>An evidence register.</strong> Every fact has an ID, source system, source reference, as-of date and consent gate, so the AI can cite it and a guard can check it.</li>
-        <li><strong>A customer knowledge graph</strong> and a GitHub Pages dashboard, with Neo4j load files, plus a plug-in that hands the permitted facts to the team's RAG notebook.</li>
-      </ul>
-      <ul class="facts"><li><b>9/9</b> checks passed</li><li><b>5</b> source systems</li><li>Python · Jupyter</li><li>Knowledge graph · Neo4j</li><li><b>Synthetic</b> data only</li></ul>
-    </div>
-    <div class="wide"><figure><img src="poc-momentum-mdm-dashboard.jpg" alt="MDM dashboard with consent switches, a customer knowledge graph where withheld facts are greyed out, an evidence register and data-quality scores" loading="lazy">
-      <figcaption>My MDM dashboard: the customer withdrew consent to use her transactions, so those facts are withheld before any AI runs. Only the facts marked Permitted are handed over.</figcaption></figure></div>
-    <div class="col" style="margin-top:32px">
-      <p>The team's Streamlit RM workspace runs the whole flow on one screen: my golden record and policy scope first, then retrieval over approved guidance notes, an LLM that writes the suggestion with citations, and a citation check that blocks any hidden or unknown fact. The relationship manager decides, and every step goes into a decision record.</p>
-    </div>
-    <div class="wide"><figure><img src="poc-momentum-rm-workspace.jpg" alt="RM workspace with a worklist, the customer knowledge graph, consent panel, AI suggestion with citations, live call transcript, evidence register and decision record" loading="lazy">
-      <figcaption>The RM workspace mid-call: the customer says she would rather the bank didn't look through her transactions, consent switches off at once, and the suggestion cites only allowed facts.</figcaption></figure></div>
-  </section>
-
   <section class="proj" id="negotiateiq">
     <div class="col">
-      <div class="eyebrow" style="margin-top:40px">Individual PoC · 2026</div>
-      <h2 style="margin-top:12px">NegotiateIQ: a RAG copilot for salary negotiation</h2>
-      <p>New HR executives negotiate salaries for nurses, pharmacists and technologists without the experience of their senior colleagues. NegotiateIQ gives them an expert at their side for UAE healthcare hiring. It retrieves how experienced executives handled similar negotiations, checks the pay policy, calculates the candidate's market position against the grade band, and coaches with a cited script, while refusing unfair or deceptive tactics and leaving the final decision to the human.</p>
-      <ul>
-        <li><strong>Knowledge base:</strong> 39 expert negotiation transcripts and the pay policy, chunked by negotiation phase.</li>
-        <li><strong>8-step RAG pipeline:</strong> guardrail check, metadata filters, query rewrites, filtered vector search, rerank, full-negotiation fetch, grounding check, then the LLM with a fixed answer template and [NEG-xxxx] / [POLICY] citations.</li>
-        <li><strong>Offer Advisor:</strong> market rate, band and best offer are calculated by a tool, not the LLM; the LLM only writes the strategy.</li>
-        <li><strong>Guardrails:</strong> 3 of 3 unsafe requests refused.</li>
-      </ul>
-      <ul class="facts"><li><b>100% local</b> on a laptop</li><li>Ollama · Llama</li><li>nomic-embed-text</li><li>Python · Streamlit</li></ul>
+      <div class="eyebrow">Individual PoC · 2026</div>
+      <h2 style="margin-top:12px">NegotiateIQ: salary negotiation copilot</h2>
+      <p class="lede">An expert at the side of every new HR executive hiring healthcare staff in the UAE: how senior colleagues handled similar negotiations, what the pay policy allows, and a cited script.</p>
     </div>
-    <div class="wide"><figure><img src="poc-negotiateiq-ask.jpg" alt="NegotiateIQ answering whether a recruit can be convinced to accept 10 percent less static pay, with a verdict, risks, policy check and cited sources" loading="lazy">
-      <figcaption>The sample question from the brief, answered from past negotiations and the policy, with every point cited.</figcaption></figure></div>
-    <div class="wide"><figure><img src="poc-negotiateiq-offer-advisor.jpg" alt="Offer Advisor for an ICU nurse with 10 years of experience: market rate, band maximum, best offer and share of the gap covered by levers" loading="lazy">
-      <figcaption>Offer Advisor: the figures are calculated from the market survey and grade bands; the scenario here needs approval.</figcaption></figure></div>
+    <div class="wide"><figure><img src="poc-negotiateiq-ask.jpg" alt="NegotiateIQ answering whether a recruit can be convinced to accept 10 percent less static pay, with a verdict, risks, policy check and cited sources" loading="lazy"><figcaption>A cited answer: verdict from past negotiations, risks, the policy check and the sources behind every point.</figcaption></figure></div>
+    <div class="wide">
+      <div class="grid">
+        <div class="box"><h4>The problem it solves</h4><p>New HR executives negotiate salaries for nurses, pharmacists and technologists without senior experience. Know-how sits in people's heads, offers vary by executive, and a wrong move loses a scarce candidate or breaks the pay band and equal-pay rules.</p></div>
+        <div class="box"><h4>What's behind it, and why</h4><ul><li><strong>Llama 3.2 (3B) on Ollama:</strong> free, private, runs on a laptop. Production option: GPT-4o on Azure OpenAI, UAE North region.</li><li><strong>nomic-embed-text</strong> embeddings over 39 expert transcripts, split by negotiation phase.</li><li><strong>Pay maths in code, not the LLM:</strong> market rate, band and best offer are calculated, so numbers stay exact.</li></ul></div>
+        <div class="box"><h4>How it saves effort and cost</h4><ul><li>Gives every new executive the senior playbook before the conversation.</li><li>No licence cost on an existing laptop; cloud estimate about USD 0.03 a question (about USD 30 per 1,000).</li><li>Refused 3 of 3 unsafe requests, such as paying a pregnant candidate less.</li></ul><p class="muted">Production measure: offer-acceptance rate and time-to-offer.</p></div>
+      </div>
+      <ol class="flow" aria-label="Workflow"><li>Guardrail check refuses unfair or deceptive tactics</li><li>Find similar negotiations (filters, rewrites, rerank)</li><li>Add the pay policy and calculated market position</li><li>Write a cited script and walk-away signals</li><li class="human">HR executive decides</li></ol>
+    </div>
   </section>
-
+  <section class="proj" id="momentum">
+    <div class="col">
+      <div class="eyebrow">PoC · 2026</div>
+      <h2 style="margin-top:12px">Momentum AI: consent-aware guidance for bank relationship managers</h2>
+      <p class="lede">An agentic layer on a bank's customer data that suggests the next three questions during a live call, shows the facts behind each one, and keeps to the customer's consent at every turn.</p>
+      <div class="role"><strong>My part: the master-data (MDM) layer</strong> that decides what the AI may know about a customer. 9/9 checks passed.</div>
+    </div>
+    <div class="wide"><figure><img src="poc-momentum-rm-workspace.jpg" alt="RM workspace with a worklist, customer knowledge graph, consent panel, AI suggestion with citations, live call transcript, evidence register and decision record" loading="lazy"><figcaption>Mid-call, the customer withdraws consent to use her transactions: those facts are hidden at once and the suggestion cites only allowed facts.</figcaption></figure></div>
+    <div class="wide">
+      <div class="grid">
+        <div class="box"><h4>The problem it solves</h4><p>Relationship managers go into conversations without the facts and permissions to hand. What the bank knows sits in separate transaction, CRM and consent systems, so moments that matter are missed and nobody can show why a topic was raised.</p></div>
+        <div class="box"><h4>What's behind it, and why</h4><ul><li><strong>Rules decide, the AI suggests:</strong> consent and policy run in code before any model call; the LLM only writes the questions.</li><li><strong>Llama</strong> (Llama 3.2 on Ollama in the prototype, hosted on Groq in the app) at temperature 0 for repeatable answers; swappable behind a gateway.</li><li><strong>Master data and a knowledge graph</strong> (matching, survivorship, consent events, Neo4j) so every fact has a source.</li></ul></div>
+        <div class="box"><h4>How it saves effort and cost</h4><ul><li>Facts are ready before the call, instead of a report read in advance.</li><li>Duplicates cleaned automatically: 329 source records to 307 customers, 95% merged without a data steward.</li><li>Compliance replays any turn from the decision record instead of rebuilding it by hand.</li></ul></div>
+      </div>
+      <ol class="flow" aria-label="Workflow"><li>Golden customer record from 5 systems</li><li>Consent rules remove facts that are not allowed</li><li>RAG + LLM suggests 3 questions, each cited</li><li>Guard blocks any hidden or unknown fact</li><li class="human">Relationship manager decides; every step recorded</li></ol>
+    </div>
+  </section>
   <section class="proj" id="facts-to-law">
     <div class="col">
-      <div class="eyebrow" style="margin-top:40px">Individual PoC · 2026</div>
-      <h2 style="margin-top:12px">EvidenceBound Facts-to-Law: court and hospital workspace</h2>
-      <p>A Streamlit workspace that records the facts of a case and suggests links to laws and policies, for court cases (civil, labour, criminal, traffic) and hospital reviews (patient safety, operations, HR). It does not decide fault, guilt or liability: <strong>the human decision is final</strong>, and that banner appears in the app and in every report.</p>
-      <ul>
-        <li><strong>Brief:</strong> what happened, what is disputed, which records are missing, and an assessment of the evidence for each claim (not a decision), with the strongest point against it.</li>
-        <li><strong>Evidence board:</strong> people, records and records still needed, joined by labelled links, with conflicts marked. Official and independent records weigh more than interested parties.</li>
-        <li><strong>Requests:</strong> ask a department for the minimum record needed, track it to review, and log every change in an audit trail.</li>
-        <li><strong>Decide:</strong> decision options with their supporting and opposing facts; the reviewer chooses, writes the reasons and downloads a decision record.</li>
-      </ul>
-      <ul class="facts"><li><b>Streamlit</b> app</li><li>Llama on <b>Groq</b>, rule-based without a key</li><li>UAE law references</li><li><b>Synthetic</b> cases</li></ul>
+      <div class="eyebrow">Individual PoC · 2026</div>
+      <h2 style="margin-top:12px">EvidenceBound Facts-to-Law: court and hospital case workspace</h2>
+      <p class="lede">Records the facts of a case with their sources, weighs the evidence for and against each claim, and suggests links to UAE laws and policies. It never decides fault: the human decision is final.</p>
     </div>
-    <div class="wide"><figure><img src="poc-ftl-worklist.jpg" alt="Facts-to-Law worklist of open court and hospital cases by priority, with the banner Human decision is final" loading="lazy">
-      <figcaption>Today's worklist: open court and hospital cases by priority and due date.</figcaption></figure></div>
-    <div class="wide"><figure><img src="poc-ftl-evidence.jpg" alt="Key facts table with source and status, and an evidence map for the claim that the June 2025 salary was paid" loading="lazy">
-      <figcaption>Evidence tab: key facts with their source and exact quote, and the evidence for and against one claim.</figcaption></figure></div>
+    <div class="wide"><figure><img src="poc-ftl-evidence.jpg" alt="Key facts with source and status, and an evidence map for and against one claim" loading="lazy"><figcaption>Evidence tab: key facts with their source and exact quote, and the evidence for and against one claim.</figcaption></figure></div>
+    <div class="wide">
+      <div class="grid">
+        <div class="box"><h4>The problem it solves</h4><p>Lawyers, judges, investigators and hospital quality teams must read many records, spot where sources disagree, chase missing evidence and link facts to the right law or policy. It is slow, inconsistent and hard to audit.</p></div>
+        <div class="box"><h4>What's behind it, and why</h4><ul><li><strong>gpt-oss-120b on Groq</strong> at temperature 0 with JSON output, to extract facts, link laws and assess evidence the same way every time.</li><li><strong>Whisper large-v3-turbo</strong> for Arabic or English voice notes, plus an Arabic brief.</li><li><strong>Guardrails in code:</strong> sentences citing unknown facts or using verdict words are removed; unconfirmed law articles are hidden. Runs rule-based without a key.</li></ul></div>
+        <div class="box"><h4>How it saves effort and cost</h4><ul><li>One-screen brief: what happened, what is disputed, what is missing, deadline.</li><li>Record requests pre-filled with the minimum scope needed (PDPL), tracked to review.</li><li>Audit trail and a downloadable decision record, ready for review.</li></ul></div>
+      </div>
+      <ol class="flow" aria-label="Workflow"><li>Brief: facts, disputes and missing records</li><li>Evidence board: for and against each claim</li><li>Requests: get the missing records</li><li>Decide: options with supporting facts</li><li class="human">Reviewer decides and signs; audit trail kept</li></ol>
+    </div>
   </section>
-
   <section class="proj" id="more">
     <div class="col">
-      <h2 style="margin-top:40px">More to come</h2>
-      <p>These are my first standalone PoCs. New standalone agents and Oracle AI Agent Studio work will be added here as they are built, with screenshots.</p>
+      <h2>More to come</h2>
+      <p>New standalone agents and Oracle AI Agent Studio work will be added here as they are built.</p>
+      <h2>What these projects show</h2>
+      <p>The hard part of enterprise AI is not the model. It is deciding what the model is allowed to see, proving where every answer came from, and keeping a person accountable for the decision. That is the same governance I apply to AI agents on Oracle Fusion HCM.</p>
+      <p class="note">All data in these prototypes and screenshots is synthetic.</p>
     </div>
   </section>
-
-  <div class="col">
-    <h2>What these projects taught me</h2>
-    <p>The hard part of enterprise AI is not the model. It is deciding what the model is allowed to see, proving where every answer came from, and keeping a person accountable for the decision. That is the same governance work I do with AI agents on Oracle Fusion HCM.</p>
-    <p class="note">All data in these prototypes and screenshots is synthetic.</p>
-  </div>
 </main>
-
 <footer><div class="col">Meeramaheswari Annadurai · Business Applications Principal · Oracle Fusion HCM &amp; Enterprise AI</div></footer>
 </body>
 </html>

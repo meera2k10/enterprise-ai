@@ -83,6 +83,23 @@ footer{padding:40px 0 60px;border-top:1px solid var(--line);font-size:13px;color
 .site-nav a.sn-on{color:#0b2a47;font-weight:600}
 @media (max-width:560px){.site-nav .sn-in{height:auto;flex-wrap:wrap;gap:6px 16px;padding:10px 16px}.site-nav .sn-brand{flex-basis:100%;font-size:15px}}
 </style>
+<style id="mock-css">
+.mock{border:1px solid var(--line,#dbe5e9);border-radius:12px;background:var(--surface,#fff);padding:16px;font-size:14px;line-height:1.45;box-shadow:0 6px 20px rgba(10,40,55,.08)}
+.mock .mh{font-weight:600;font-size:12px;letter-spacing:.1em;text-transform:uppercase;opacity:.7;margin-bottom:10px}
+.mock .u{margin:6px 0 6px auto;max-width:80%;background:#e8f0f4;color:#12303d;border-radius:10px 10px 2px 10px;padding:7px 10px;width:fit-content}
+.mock .a{margin:6px auto 6px 0;max-width:88%;background:#f6efe9;color:#12303d;border-radius:10px 10px 10px 2px;padding:7px 10px;width:fit-content}
+.mock .chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}.mock .chips span{border:1px solid #c9d6dc;border-radius:999px;padding:2px 9px;font-size:12px}
+.mock .btn{display:inline-block;background:#0e3a4f;color:#fff;border-radius:6px;padding:3px 10px;font-size:12px;margin-top:6px}
+.mflow{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 0;padding:0;list-style:none;counter-reset:m}
+.mflow li{counter-increment:m;flex:1 1 140px;border:1px solid var(--line,#dbe5e9);border-top:3px solid #2f8f9b;border-radius:8px;padding:8px 10px;font-size:14px;background:var(--surface,#fff);margin:0}
+.mflow li::before{content:counter(m) ". ";font-weight:700;color:#2f8f9b}
+.mflow li.h{border-top-color:#c8663c}.mflow li.h::before{color:#c8663c}
+.wire{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.wire div{border:1px dashed #9fb4bd;border-radius:8px;padding:12px;font-size:14px;color:inherit}
+.wire div b{display:block;margin-bottom:4px}
+.wire .full{grid-column:1/-1;border-style:solid;border-left:4px solid #c8663c}
+.mcap{font-size:13px;opacity:.75;margin-top:8px}
+</style>
 </head>
 <body>
 <nav class="site-nav" aria-label="Site"><div class="sn-in">
@@ -98,8 +115,8 @@ footer{padding:40px 0 60px;border-top:1px solid var(--line);font-size:13px;color
 <header>
   <div class="eyebrow">Oracle Fusion Cloud HCM · AI Agent Studio · Redwood</div>
   <h1>AI agents in Oracle Fusion HCM — what we switched on, and what it took</h1>
-  <p class="lede">Employee time-off, manager team absence, payroll self-service, a RAG policy advisor and Redwood payslip analytics — rolled out in-house without a Systems Integrator. This page shows the agents working, the profile options behind them, and the real fixes we needed along the way.</p>
-  <div class="notice"><b>Disclaimer.</b> Screenshots are from a <b>test environment</b> and have been anonymised: the organisation name, people, person numbers, contact details, URLs and every pay amount have been replaced with fictitious values (“Demo Healthcare”, “Aisha Rahman”, “Daniel Brooks”). Chart scales were changed to match the fictitious figures. No real employee or salary data is shown. This is a personal write-up, not an official statement of Oracle or of any employer; profile option codes and agent behaviour change between quarterly updates, so always confirm against Oracle documentation for your release.</div>
+  <p class="lede">Employee time-off, manager team absence, payroll self-service, a RAG policy advisor and Redwood payslip analytics — rolled out in-house without a Systems Integrator. This page shows how the agents work, the profile options behind them, and the real fixes we needed along the way.</p>
+  <div class="notice"><b>Disclaimer.</b> The illustrations on this page are simplified diagrams, not screenshots of any organisation’s system. No employee, organisation or salary data is shown. This is a personal write-up, not an official statement of Oracle or of any employer; profile option codes and agent behaviour change between quarterly updates, so always confirm against Oracle documentation for your release.</div>
   <div class="stats">
     <div class="stat"><b>5</b><span>agent use cases in Redwood</span></div>
     <div class="stat"><b>3</b><span>modules: Absence, Payroll, Core HCM</span></div>
@@ -123,15 +140,10 @@ footer{padding:40px 0 60px;border-top:1px solid var(--line);font-size:13px;color
         <li>Validates against the absence types the person is eligible for</li>
       </ul>
     </div>
-    <figure><img src="01-timeoff-assistant.png" alt="Time-off Assistant opened from the Apply Leave card with quick actions" loading="lazy"><figcaption>Opened from “Ask Oracle” on the Apply Leave card.</figcaption></figure>
+    <figure><div class="mock"><div class="mh">Time-off Assistant</div><div class="chips"><span>Log absence</span><span>Edit absence</span><span>Withdraw absence</span></div><div class="u">I need annual leave next Monday and Tuesday</div><div class="a">Annual leave, 2 days. Shall I submit it?</div></div><figcaption>Opened from “Ask Oracle” on the Apply Leave card (illustration).</figcaption></figure>
   </div>
 
-  <div class="gallery">
-    <figure><img src="02-absence-type-check.png" alt="Agent asks the user to choose a valid absence type" loading="lazy"><figcaption>“Log a vacation” isn't an absence type here, so the agent stops and lists the valid ones instead of guessing.</figcaption></figure>
-    <figure><img src="03-confirm-request.png" alt="Agent confirmation card with absence details" loading="lazy"><figcaption>Confirmation card: type, start/end, duration — the user approves.</figcaption></figure>
-    <figure><img src="04-absence-submitted.png" alt="Absence submitted successfully message" loading="lazy"><figcaption>Submitted through the standard absence API, so normal approval workflow applies.</figcaption></figure>
-  </div>
-
+  <div class="gallery-flow"><ol class="mflow"><li>Employee asks in plain language</li><li>Agent checks the absence types the person may use, and asks if unclear</li><li>Confirmation card: type, dates, duration</li><li class="h">Employee approves</li><li>Submitted through the standard absence API; normal approval workflow applies</li></ol></div>
   <div class="agent">
     <div>
       <span class="tag">Absence · Manager</span>
@@ -139,7 +151,7 @@ footer{padding:40px 0 60px;border-top:1px solid var(--line);font-size:13px;color
       <p>Launched from the My Team spotlight. Managers ask about a named team member and get current plan balances with an explanation of how the balance is built (adjustments, absences taken, carryover).</p>
       <p><span class="tag warn">Observed limitation</span><br>A team-wide question (“leave details of my team for 2026”) returned <code>null</code>, while the same question for a named person worked. Others have reported the hierarchy lookup issue on Customer Connect — ask per person until it's addressed in your release.</p>
     </div>
-    <figure><img src="05-my-team-agent.png" alt="My Team absence agent showing a team member's leave balances" loading="lazy"><figcaption>Per-person balances work; the team-wide query returned null.</figcaption></figure>
+    <figure><div class="mock"><div class="mh">Leave and Absence Analyst · My Team</div><div class="u">Leave details of [team member]</div><div class="a">Current balances by plan, with how each is built: adjustments, absences taken, carryover.</div><div class="u">Leave details of my whole team for this year</div><div class="a"><i>null</i> (team-wide lookup issue)</div></div><figcaption>Per-person balances work; the team-wide query returned null (illustration).</figcaption></figure>
   </div>
 
   <div class="agent">
@@ -149,7 +161,7 @@ footer{padding:40px 0 60px;border-top:1px solid var(--line);font-size:13px;color
       <p>Opened from the Redwood Payslips page. Answers “show my recent payslips” with period, payment date and net amount for every archived payslip the employee can see — no separate report or download.</p>
       <ul class="tight"><li>Respects the same payslip data security as the page</li><li>Works only once payslips are generated with a valid template (see fix 6)</li></ul>
     </div>
-    <figure><img src="06-pay-analyst.png" alt="Pay Analyst agent listing recent payslips" loading="lazy"><figcaption>Amounts are fictitious.</figcaption></figure>
+    <figure><div class="mock"><div class="mh">Pay Analyst</div><div class="u">Show my recent payslips</div><div class="a">1. Period · payment date · net amount<br>2. Period · payment date · net amount<br>3. …</div></div><figcaption>Answers from archived payslips with the same data security as the page (illustration).</figcaption></figure>
   </div>
 
   <div class="agent">
@@ -158,7 +170,7 @@ footer{padding:40px 0 60px;border-top:1px solid var(--line);font-size:13px;color
       <h3>Redwood payslip analytics</h3>
       <p>Not an agent, but the companion piece: the Redwood Payslips page charts earnings by element across periods, so an employee can see at a glance why one month differs — here a leave-entitlement payment and retro element in one period.</p>
     </div>
-    <figure><img src="07-payslip-analytics.png" alt="Redwood payslip earnings chart by element" loading="lazy"><figcaption>Earnings by element, per process date (scale adjusted to fictitious values).</figcaption></figure>
+    <figure><div class="mock"><div class="mh">Redwood Payslips · Analytics</div><div class="wire"><div><b>Earnings by element</b>Chart per process date</div><div><b>Why this month differs</b>e.g. a leave-entitlement payment or a retro element</div></div></div><figcaption>Earnings by element across periods (illustration).</figcaption></figure>
   </div>
 
   <div class="agent">
@@ -168,7 +180,7 @@ footer{padding:40px 0 60px;border-top:1px solid var(--line);font-size:13px;color
       <p>A retrieval-augmented agent on the New Absence page meant to answer policy questions (“what notice do I need for annual leave?”) from the organisation's own leave policy.</p>
       <p><span class="tag warn">Lesson learned</span><br>In our first test it answered that no specific information was available for the employer and legislation, then pointed the user to HR. A RAG agent can only answer from documents that are actually attached and indexed for it — the agent was live before the policy content was. The honest fallback is the right behaviour; the fix is content, not prompts.</p>
     </div>
-    <figure><img src="08-policy-rag-agent.png" alt="Policy advisor agent responding that no specific information is available" loading="lazy"><figcaption>Fallback answer when the policy document isn't indexed yet.</figcaption></figure>
+    <figure><div class="mock"><div class="mh">Leave and Absence Policy Advisor</div><div class="u">What notice do I need for annual leave?</div><div class="a">No specific information is available for your employer and legislation. Please contact HR.</div></div><figcaption>Honest fallback when the policy document isn’t indexed yet (illustration).</figcaption></figure>
   </div>
 </section>
 
@@ -207,7 +219,7 @@ footer{padding:40px 0 60px;border-top:1px solid var(--line);font-size:13px;color
 </section>
 
 <section id="fixes">
-  <h2>Real fixes — not just screenshots</h2>
+  <h2>Real fixes from the rollout</h2>
   <p class="sub">Issues we actually hit in this rollout, the root cause, and what resolved them.</p>
 
   <div class="fix"><h3>1 · Redwood person search returns nothing</h3>
@@ -265,7 +277,7 @@ footer{padding:40px 0 60px;border-top:1px solid var(--line);font-size:13px;color
 </main>
 
 <footer><div class="wrap">
-  © 2026 Meera Annadurai · Oracle Fusion HCM &amp; AI. Oracle, Oracle Fusion and Redwood are trademarks of Oracle and/or its affiliates; this site is independent and not endorsed by Oracle. All names and figures in screenshots are fictitious.
+  © 2026 Meera Annadurai · Oracle Fusion HCM &amp; AI. Oracle, Oracle Fusion and Redwood are trademarks of Oracle and/or its affiliates; this site is independent and not endorsed by Oracle. Illustrations are simplified diagrams.
 </div></footer>
 </body>
 </html>

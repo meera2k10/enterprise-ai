@@ -74,15 +74,6 @@ ol.steps>li::before{content:counter(s);position:absolute;left:0;top:0;width:28px
 .links li{margin:6px 0}
 footer{padding:40px 0 60px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
 </style>
-<style id="site-nav-css">
-.site-nav{position:sticky;top:0;z-index:1000;width:100vw;margin-left:calc(50% - 50vw);margin-top:0;box-sizing:border-box;background:#ffffff;border-bottom:1px solid #dfe5ec;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
-.site-nav .sn-in{max-width:1080px;margin:0 auto;padding:0 16px;height:56px;display:flex;align-items:center;gap:22px;overflow-x:auto;white-space:nowrap}
-.site-nav .sn-brand{margin-right:auto;font-weight:700;font-size:16px;color:#0b2a47;text-decoration:none}
-.site-nav a.sn-link{font-size:14px;color:#5b6b7b;text-decoration:none;border:0}
-.site-nav a.sn-link:hover{color:#0b2a47}
-.site-nav a.sn-on{color:#0b2a47;font-weight:600}
-@media (max-width:560px){.site-nav .sn-in{height:auto;flex-wrap:wrap;gap:6px 16px;padding:10px 16px}.site-nav .sn-brand{flex-basis:100%;font-size:15px}}
-</style>
 <style id="mock-css">
 .mock{border:1px solid var(--line,#dbe5e9);border-radius:12px;background:var(--surface,#fff);padding:16px;font-size:14px;line-height:1.45;box-shadow:0 6px 20px rgba(10,40,55,.08)}
 .mock .mh{font-weight:600;font-size:12px;letter-spacing:.1em;text-transform:uppercase;opacity:.7;margin-bottom:10px}
@@ -100,16 +91,72 @@ footer{padding:40px 0 60px;border-top:1px solid var(--line);font-size:13px;color
 .wire .full{grid-column:1/-1;border-style:solid;border-left:4px solid #c8663c}
 .mcap{font-size:13px;opacity:.75;margin-top:8px}
 </style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style id="mnav-css">
+.mnav{--mn-bg:#18130e;--mn-ink:#9a9088;--mn-hi:#f0ebe3;--mn-acc:#d4855a;--mn-line:#B5672B;font-family:'IBM Plex Sans',system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--mn-bg);border-bottom:2px solid var(--mn-line);z-index:1000;box-sizing:border-box}
+.mnav *{box-sizing:border-box}
+.mnav.mnav-sticky{position:sticky;top:0;width:100vw;margin-left:calc(50% - 50vw);margin-top:0}
+.mnav .mnav-in{height:64px;max-width:1240px;margin:0 auto;padding:0 2rem;display:flex;align-items:center;gap:1.5rem;width:100%}
+.mnav .mnav-logo{font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:.85rem;color:var(--mn-hi);letter-spacing:.08em;text-decoration:none;flex-shrink:0;margin-right:auto;border:0}
+.mnav .mnav-logo span{color:var(--mn-acc)}
+.mnav ul{list-style:none;margin:0;padding:0}
+.mnav .mnav-menu{display:flex;align-items:center;gap:1.7rem}
+.mnav .mnav-menu>li{position:relative}
+.mnav .mnav-menu>li>a,.mnav .mnav-ddbtn{font:500 .76rem/1 'IBM Plex Sans',system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mn-ink);text-decoration:none;white-space:nowrap;background:none;border:0;padding:.55rem 0;cursor:pointer;display:inline-flex;align-items:center;gap:.35rem;transition:color .2s;border-bottom:2px solid transparent}
+.mnav .mnav-menu>li>a:hover,.mnav .mnav-ddbtn:hover,.mnav .mnav-dd.open .mnav-ddbtn{color:var(--mn-acc)}
+.mnav .mnav-menu>li>a.is-current,.mnav .mnav-ddbtn.is-current{color:var(--mn-hi);border-bottom-color:var(--mn-acc)}
+.mnav a:focus-visible,.mnav button:focus-visible{outline:2px solid var(--mn-acc);outline-offset:3px;border-radius:3px}
+.mnav .mnav-caret{font-size:.7rem;opacity:.8;transition:transform .2s ease}
+.mnav .mnav-dd.open .mnav-caret{transform:rotate(180deg)}
+.mnav .mnav-menu>li>a.mnav-ask{color:var(--mn-acc);border:1px solid var(--mn-line);border-radius:999px;padding:.5rem .95rem}
+.mnav .mnav-menu>li>a.mnav-ask:hover,.mnav .mnav-menu>li>a.mnav-ask.is-current{background:var(--mn-line);color:#fff;border-color:var(--mn-line)}
+.mnav .mnav-sub{position:absolute;top:calc(100% + 14px);left:50%;min-width:300px;transform:translate(-50%,-6px);background:#211a13;border:1px solid #3a2e22;border-top:2px solid var(--mn-line);border-radius:10px;padding:.45rem;box-shadow:0 14px 34px rgba(0,0,0,.45);opacity:0;visibility:hidden;transition:opacity .18s ease,transform .18s ease,visibility .18s}
+.mnav .mnav-sub::before{content:"";position:absolute;left:0;right:0;top:-16px;height:16px}
+.mnav .mnav-dd.open .mnav-sub{opacity:1;visibility:visible;transform:translate(-50%,0);transition:opacity .18s ease,transform .18s ease,visibility 0s}
+.mnav .mnav-sub a{display:block;padding:.6rem .8rem;border-radius:7px;color:var(--mn-hi);text-decoration:none;font-size:.86rem;font-weight:500;letter-spacing:.01em;text-transform:none;border:0;border-left:2px solid transparent;transition:background .15s,border-color .15s}
+.mnav .mnav-sub a small{display:block;color:var(--mn-ink);font-size:.74rem;font-weight:400;margin-top:.15rem}
+.mnav .mnav-sub a:hover,.mnav .mnav-sub a:focus-visible{background:#2c231a;outline:none;border-left-color:var(--mn-acc)}
+.mnav .mnav-sub a.is-current{border-left-color:var(--mn-acc);background:#2a2018}
+.mnav .mnav-burger{display:none;background:none;border:1px solid #3a2e22;color:var(--mn-hi);border-radius:8px;padding:.45rem .7rem;font:500 .78rem 'IBM Plex Sans',sans-serif;letter-spacing:.06em;cursor:pointer}
+@media (max-width:1060px){
+ .mnav .mnav-in{padding:0 1.2rem;height:60px}
+ .mnav .mnav-burger{display:inline-flex;align-items:center;gap:.4rem}
+ .mnav .mnav-menu{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--mn-bg);border-bottom:2px solid var(--mn-line);padding:.4rem 1.2rem 1rem;max-height:calc(100vh - 60px);overflow-y:auto;box-shadow:0 14px 30px rgba(0,0,0,.4)}
+ .mnav .mnav-menu.show{display:flex}
+ .mnav .mnav-menu>li{border-bottom:1px solid #2c231a}
+ .mnav .mnav-menu>li>a,.mnav .mnav-ddbtn{width:100%;justify-content:space-between;padding:.95rem 0;font-size:.8rem}
+ .mnav .mnav-menu>li>a.mnav-ask{margin:.7rem 0;justify-content:center}
+ .mnav .mnav-sub{position:static;transform:none;min-width:0;opacity:1;visibility:visible;box-shadow:none;border:0;background:transparent;padding:0 0 0 .6rem;max-height:0;overflow:hidden;transition:max-height .25s ease}
+ .mnav .mnav-sub::before{display:none}
+ .mnav .mnav-dd.open .mnav-sub{transform:none;max-height:420px;padding-bottom:.5rem}
+}
+@media (prefers-reduced-motion:reduce){.mnav *{transition:none!important}}
+</style>
 </head>
 <body>
-<nav class="site-nav" aria-label="Site"><div class="sn-in">
-    <a class="sn-brand" href="./index.html">Meera Annadurai</a>
-    <a class="sn-link" href="./index.html">Home</a>
-    <a class="sn-link" href="./weekly-hr-snapshot.html">Analytics</a>
-    <a class="sn-link sn-on" href="./ai-agents.html">AI Agents</a>
-    <a class="sn-link" href="./concierge.html">Concierge Apps</a>
-    <a class="sn-link" href="./ai-projects.html">AI Projects</a>
-</div></nav>
+<nav class="mnav mnav-sticky" data-page="ai-agents" aria-label="Main">
+  <div class="mnav-in">
+    <a class="mnav-logo" href="./index.html" aria-label="Meera Annadurai, home">M<span>.</span>Annadurai</a>
+    <button class="mnav-burger" type="button" aria-expanded="false" aria-controls="mnav-menu">&#9776; Menu</button>
+    <ul class="mnav-menu" id="mnav-menu">
+      <li><a href="./index.html#about" data-sec="about">About</a></li>
+      <li><a href="./index.html#expertise" data-sec="expertise">Expertise</a></li>
+      <li class="mnav-dd">
+        <button class="mnav-ddbtn is-current" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="mnav-ai">AI &amp; Innovation <span class="mnav-caret" aria-hidden="true">&#9662;</span></button>
+        <ul class="mnav-sub" id="mnav-ai" role="menu" aria-label="AI and Innovation">
+        <li role="none"><a role="menuitem" href="./index.html#ai">AI Overview<small>Highlights of my AI work</small></a></li>
+        <li role="none"><a role="menuitem" href="./ai-agents.html" class="is-current" aria-current="page">Enterprise AI Agents<small>Oracle AI Agent Studio in production</small></a></li>
+        <li role="none"><a role="menuitem" href="./concierge.html">Concierge Apps<small>Employee and manager agent apps</small></a></li>
+        <li role="none"><a role="menuitem" href="./ai-projects.html">AI Projects &amp; PoCs<small>Standalone RAG agents and PoCs</small></a></li>
+        </ul>
+      </li>
+      <li><a href="./ask.html" class="mnav-ask">Ask my resume</a></li>
+      <li><a href="./weekly-hr-snapshot.html">Analytics</a></li>
+      <li><a href="./index.html#writing" data-sec="writing">Writing</a></li>
+      <li><a href="./index.html#contact" data-sec="contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
 
 <main class="wrap">
 <header>
@@ -279,5 +326,6 @@ footer{padding:40px 0 60px;border-top:1px solid var(--line);font-size:13px;color
 <footer><div class="wrap">
   © 2026 Meera Annadurai · Oracle Fusion HCM &amp; AI. Oracle, Oracle Fusion and Redwood are trademarks of Oracle and/or its affiliates; this site is independent and not endorsed by Oracle. Illustrations are simplified diagrams.
 </div></footer>
+<script id="mnav-js">function p2a(){var N=['click','expertise','indexOf','3528636jnRoUB','.mnav-burger','setAttribute','stopPropagation','activeElement','contains','4734620fXVeAU','about','observe','ArrowDown','contact','data-page','remove','.mnav','2QMbiyP','-45%\x200px\x20-50%\x200px','show','keydown','matches','.mnav-menu','prototype','addEventListener','true','preventDefault','3347112mfuSOT','Home','matchMedia','target','add','.mnav-menu\x20a','focusout','9364999fJglTH','key','5107452NBgbzN','aria-expanded','653243hoLtqQ','classList','home','keys','8ABcdeJ','is-current','focus','IntersectionObserver','Escape','querySelectorAll','End','toggle','.mnav-dd','forEach','ArrowUp','.mnav-ddbtn','call','getAttribute','now','7920198PQvgee','querySelector','false','length','open'];p2a=function(){return N;};return p2a();}function p2b(a,b){a=a-0xc6;var c=p2a();var d=c[a];return d;}(function(a,b){var t=p2b,c=a();while(!![]){try{var d=-parseInt(t(0xf9))/0x1*(-parseInt(t(0xe4))/0x2)+-parseInt(t(0xd6))/0x3+parseInt(t(0xee))/0x4+-parseInt(t(0xdc))/0x5+parseInt(t(0xf7))/0x6+parseInt(t(0xf5))/0x7*(parseInt(t(0xfd))/0x8)+-parseInt(t(0xce))/0x9;if(d===b)break;else c['push'](c['shift']());}catch(e){c['push'](c['shift']());}}}(p2a,0xa507a),(function(){var u=p2b,a=document[u(0xcf)](u(0xe3));if(!a)return;var b=a[u(0xcf)](u(0xc7)),c=b[u(0xcf)](u(0xca)),d=b[u(0xcf)]('.mnav-sub'),e=Array[u(0xea)]['slice'][u(0xcb)](d[u(0x102)]('a')),f=a[u(0xcf)](u(0xd7)),g=a['querySelector'](u(0xe9)),h=window[u(0xf0)]('(min-width:1061px)'),i=null,j=0x0;function k(p,q){var v=u;b[v(0xfa)][v(0xc6)](v(0xd2),p),c[v(0xd8)]('aria-expanded',p?v(0xec):v(0xd0));if(p&&q&&e[0x0])setTimeout(function(){var w=v;e[0x0][w(0xff)]();},0x14);}c[u(0xeb)]('click',function(p){var x=u;p[x(0xd9)]();if(h[x(0xe8)]&&Date['now']()-j<0x258){k(!![]);return;}k(!b[x(0xfa)][x(0xdb)]('open'));}),c[u(0xeb)](u(0xe7),function(p){var y=u;p['key']==='ArrowDown'&&(p[y(0xed)](),k(!![],!![]));}),d[u(0xeb)]('keydown',function(p){var z=u,q=e[z(0xd5)](document[z(0xda)]);if(p[z(0xf6)]===z(0xdf))p[z(0xed)](),e[(q+0x1)%e[z(0xd1)]][z(0xff)]();else{if(p[z(0xf6)]===z(0xc9)){p[z(0xed)]();if(q<=0x0)c[z(0xff)]();else e[q-0x1][z(0xff)]();}else{if(p[z(0xf6)]===z(0xef))p[z(0xed)](),e[0x0][z(0xff)]();else{if(p[z(0xf6)]===z(0x103))p[z(0xed)](),e[e[z(0xd1)]-0x1][z(0xff)]();else p['key']===z(0x101)&&(k(![]),c[z(0xff)]());}}}}),b[u(0xeb)](u(0xf4),function(p){var A=u;if(h[A(0xe8)]&&!b['contains'](p['relatedTarget']))k(![]);}),b[u(0xeb)]('mouseenter',function(){var B=u;if(h['matches']){clearTimeout(i);if(!b[B(0xfa)][B(0xdb)](B(0xd2)))j=Date[B(0xcd)]();k(!![]);}}),b[u(0xeb)]('mouseleave',function(){var C=u;h[C(0xe8)]&&(clearTimeout(i),i=setTimeout(function(){k(![]);},0xa0));}),document[u(0xeb)]('click',function(p){var D=u;if(!b['contains'](p[D(0xf1)]))k(![]);!a[D(0xdb)](p[D(0xf1)])&&g[D(0xfa)][D(0xdb)](D(0xe6))&&(g[D(0xfa)][D(0xe2)]('show'),f[D(0xd8)](D(0xf8),D(0xd0)));}),document[u(0xeb)](u(0xe7),function(p){var E=u;if(p[E(0xf6)]===E(0x101)){if(b[E(0xfa)][E(0xdb)](E(0xd2)))k(![]);g[E(0xfa)][E(0xdb)](E(0xe6))&&(g[E(0xfa)][E(0xe2)](E(0xe6)),f[E(0xd8)](E(0xf8),E(0xd0)),f['focus']());}}),f[u(0xeb)](u(0xd3),function(p){var F=u;p[F(0xd9)]();var q=!g[F(0xfa)][F(0xdb)](F(0xe6));g['classList'][F(0xc6)](F(0xe6),q),f[F(0xd8)]('aria-expanded',q?F(0xec):F(0xd0));}),Array[u(0xea)][u(0xc8)][u(0xcb)](a[u(0x102)](u(0xf3)),function(p){var G=u;p[G(0xeb)](G(0xd3),function(){var H=G;g[H(0xfa)][H(0xe2)]('show'),f['setAttribute'](H(0xf8),'false'),k(![]);});});if(a['getAttribute'](u(0xe1))===u(0xfb)&&u(0x100)in window){var l={'about':u(0xdd),'expertise':u(0xd4),'ai':'ai','writing':'writing','contact':u(0xe0)},m={};Array[u(0xea)][u(0xc8)][u(0xcb)](a[u(0x102)]('[data-sec]'),function(p){var I=u;m[p[I(0xcc)]('data-sec')]=p;});var o=new IntersectionObserver(function(p){var J=u;p[J(0xc8)](function(q){var K=J;if(q['isIntersecting']){Object[K(0xfc)](m)[K(0xc8)](function(s){var L=K;m[s][L(0xfa)][L(0xe2)](L(0xfe));});var r=l[q[K(0xf1)]['id']];if(m[r])m[r][K(0xfa)][K(0xf2)]('is-current');if(r==='ai')c[K(0xfa)]['add'](K(0xfe));else c[K(0xfa)]['remove'](K(0xfe));}});},{'rootMargin':u(0xe5)});Object[u(0xfc)](l)[u(0xc8)](function(p){var M=u,q=document['getElementById'](p);if(q)o[M(0xde)](q);});}}()));</script>
 </body>
 </html>

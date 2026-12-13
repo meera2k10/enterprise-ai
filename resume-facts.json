@@ -1,5 +1,8 @@
 {
- "_readme": "Meera's resume facts for ask.html. Edit the 'fact' text (keep each 'id'). To add a fact, copy a node and give it a new id in CAPITALS. Links between facts are in 'edges'.",
+ "_readme": "Meera's verified resume knowledge base for ask.html and the home chat. Generated from resume_kb.py; edit that file and rebuild. Each node is one fact with its resume source ('ref') and the domains it is evidence for. 'projects' holds one record per documented project (null = not documented).",
+ "version": "2026-12-13.1",
+ "resumeSource": "MeeraMaheswari_Annadurai_Enterprise_AI.docx (her own edit, 12 Dec 2026)",
+ "showEmail": false,
  "profile": {
   "name": "MeeraMaheswari Annadurai",
   "headline": "Enterprise Applications & AI Transformation | Oracle Fusion HCM, Payroll, LMS, Recruitment & OIC | Generative AI & AI Agents | 18+ years",
@@ -14,205 +17,546 @@
    "id": "MEERA",
    "type": "person",
    "label": "MeeraMaheswari Annadurai",
-   "fact": "Enterprise applications and AI Innovation Practitioner with 18+ years delivering Oracle Fusion Cloud and EBS programmes in the UAE across healthcare, aviation, utilities and free-zone organisations. Based in Dubai, UAE. Seeking a leadership role governing enterprise applications and AI."
+   "fact": "Enterprise applications and AI Innovation Practitioner with 18+ years delivering Oracle Fusion Cloud and EBS programmes in the UAE across healthcare, aviation, utilities and free-zone organisations. Based in Dubai, UAE. Seeking a leadership role governing enterprise applications and AI.",
+   "ref": "Resume › Professional Summary",
+   "domains": [
+    "transformation"
+   ],
+   "evidence": "resume"
   },
   {
    "id": "CONTACT",
    "type": "other",
    "label": "Contact",
-   "fact": "Leave a message or your email in this chat and Meera will get back to you. LinkedIn: https://www.linkedin.com/in/meeraka/. Portfolio: https://meera2k10.github.io/enterprise-ai. Location: Dubai, UAE."
+   "fact": "Leave a message or your email in this chat and Meera will get back to you. LinkedIn: https://www.linkedin.com/in/meeraka/. Portfolio: https://meera2k10.github.io/enterprise-ai. Location: Dubai, UAE.",
+   "ref": "Resume › Contact",
+   "domains": [],
+   "evidence": "resume"
   },
   {
    "id": "LANG",
    "type": "other",
    "label": "Languages",
-   "fact": "English (professional), Tamil (native speaker), Hindi (read/write). Nationality: Indian."
+   "fact": "English (professional), Tamil (native speaker), Hindi (read/write). Nationality: Indian.",
+   "ref": "Resume › Languages / Personal Information",
+   "domains": [],
+   "evidence": "resume"
   },
   {
    "id": "CUR",
    "type": "role",
    "label": "International hospital, Dubai (healthcare)\nBusiness Applications Principal (leadership)\nJun 2025 – Present",
-   "fact": "Business Applications Principal (AI, HCM, Payroll, Recruitment, LMS & OIC) at an international hospital in Dubai (healthcare sector), Jun 2025 – present. Leadership role: owns business applications design, leads implementations, designs complex solutions, and runs vendor management and change management. Leads HCM, Payroll, Learning (LMS), Recruitment, OIC and AI projects and owns delivery end to end."
+   "fact": "Business Applications Principal (AI, HCM, Payroll, Recruitment, LMS & OIC) at an international hospital in Dubai (healthcare sector), Jun 2025 – present. Leadership role: owns business applications design, leads implementations, designs complex solutions, and runs vendor management and change management. Leads HCM, Payroll, Learning (LMS), Recruitment, OIC and AI projects and owns delivery end to end.",
+   "ref": "Resume › Professional Experience › Jun 2025 – Present (healthcare)",
+   "domains": [
+    "hcm",
+    "payroll",
+    "learning",
+    "recruitment",
+    "integration",
+    "ai_agents",
+    "leadership",
+    "fusion"
+   ],
+   "evidence": "resume"
   },
   {
    "id": "CUR_AI",
    "type": "achieve",
    "label": "AI agents & RAG HR assistant\n(-40% help-desk inquiries)",
-   "fact": "Architected a RAG-based HR self-service assistant on Fusion HCM data, cutting help-desk inquiries by 40%. Deployed production Oracle AI Agent Studio agents (Leave Assistant, Workforce Operations Absence Analyst, Policy RAG, Workflow Agent) and built custom 26C agents for Recruitment candidate screening and clinical staffing (physician/nurse position, location, absence). Debugged agent workflows via exported .wf JSON and led business-user enablement demos."
+   "fact": "Architected a RAG-based HR self-service assistant on Fusion HCM data, cutting help-desk inquiries by 40%. Deployed production Oracle AI Agent Studio agents (Leave Assistant, Workforce Operations Absence Analyst, Policy RAG, Workflow Agent) and built custom 26C agents for Recruitment candidate screening and clinical staffing (physician/nurse position, location, absence). Debugged agent workflows via exported .wf JSON and led business-user enablement demos.",
+   "ref": "Resume › Professional Experience › current role › AI Agents (Oracle AI Agent Studio)",
+   "domains": [
+    "ai_agents",
+    "genai",
+    "absence",
+    "recruitment",
+    "hcm",
+    "transformation",
+    "ai"
+   ],
+   "evidence": "resume"
   },
   {
    "id": "CUR_APPS",
    "type": "achieve",
    "label": "VBCS apps & dashboards",
-   "fact": "Built a Permission Log app on EFF (PER_PERSON_EIT_EFF) with a VBCS front-end via the workersEFF REST API, plus clinical staffing and Symptoms Analysis apps. Designed an AI Agent Studio-powered VBCS HR dashboard using BIP Person and Absence reports as REST sources, with no OAC licence. Built 10+ OAC/Power BI dashboards (attrition, leave, recruitment, overtime, headcount) and BIP/OTBI reports for the C-suite."
+   "fact": "Built a Permission Log app on EFF (PER_PERSON_EIT_EFF) with a VBCS front-end via the workersEFF REST API, plus clinical staffing and Symptoms Analysis apps. Designed an AI Agent Studio-powered VBCS HR dashboard using BIP Person and Absence reports as REST sources, with no OAC licence. Built 10+ OAC/Power BI dashboards (attrition, leave, recruitment, overtime, headcount) and BIP/OTBI reports for the C-suite.",
+   "ref": "Resume › Professional Experience › current role › Apps & Dashboards",
+   "domains": [
+    "dev",
+    "analytics",
+    "hcm",
+    "absence",
+    "oac",
+    "fusion_tech"
+   ],
+   "evidence": "resume"
   },
   {
    "id": "CUR_REDWOOD",
    "type": "achieve",
    "label": "Redwood UX migration\n(no Systems Integrator)",
-   "fact": "Independently led the multi-phase Redwood UX migration across Core HCM, Absence, Payroll, Learning, Recruitment and Performance with no Systems Integrator, owning scope, role security and quarterly patch regression. Fixed Redwood defects including a Submit action without ojAction binding, a VB Studio canvas failure after the 26A patch (stale runtime metadata), payslip generation (BIP template path, Oracle SR) and SCORM playback in Learning."
+   "fact": "Independently led the multi-phase Redwood UX migration across Core HCM, Absence, Payroll, Learning, Recruitment and Performance with no Systems Integrator, owning scope, role security and quarterly patch regression. Fixed Redwood defects including a Submit action without ojAction binding, a VB Studio canvas failure after the 26A patch (stale runtime metadata), payslip generation (BIP template path, Oracle SR) and SCORM playback in Learning.",
+   "ref": "Resume › Professional Experience › current role › Redwood UX Migration",
+   "domains": [
+    "redwood",
+    "hcm",
+    "absence",
+    "payroll",
+    "learning",
+    "recruitment",
+    "performance",
+    "fusion",
+    "leadership",
+    "transformation"
+   ],
+   "evidence": "resume"
   },
   {
    "id": "CUR_HCM",
    "type": "achieve",
    "label": "HCM 360° support\n& 45-point gap analysis",
-   "fact": "Supports Core HCM, Absence, Payroll, Learning, Recruitment and Performance. Resolved Absence error ANC-3405194 (payroll calendar), BPM approval routing (OR/AND rules) and Recruiting job visibility (OSCS index rebuild). Ran HDL loads for learning, performance ratings, visa/permits and department managers. Delivered a 45-point HCM gap analysis covering Compensation, Benefits, Workforce Health and Redwood enablement."
+   "fact": "Supports Core HCM, Absence, Payroll, Learning, Recruitment and Performance. Resolved Absence error ANC-3405194 (payroll calendar), BPM approval routing (OR/AND rules) and Recruiting job visibility (OSCS index rebuild). Ran HDL loads for learning, performance ratings, visa/permits and department managers. Delivered a 45-point HCM gap analysis covering Compensation, Benefits, Workforce Health and Redwood enablement.",
+   "ref": "Resume › Professional Experience › current role › HCM 360° Modules & Support",
+   "domains": [
+    "hcm",
+    "absence",
+    "payroll",
+    "learning",
+    "recruitment",
+    "performance",
+    "data",
+    "fusion_tech"
+   ],
+   "evidence": "resume"
   },
   {
    "id": "CUR_GOV",
    "type": "achieve",
    "label": "Integration & AI governance",
-   "fact": "Designed OIC architecture connecting Fusion with biometric systems, SharePoint and Azure Functions; established data governance across 5+ HDL load cycles. Set up role-based access for module-wise AI agents, and applied the same role-based access model to the employee and line-manager boards."
+   "fact": "Designed OIC architecture connecting Fusion with biometric systems, SharePoint and Azure Functions; established data governance across 5+ HDL load cycles. Set up role-based access for module-wise AI agents, and applied the same role-based access model to the employee and line-manager boards.",
+   "ref": "Resume › Professional Experience › current role › Integration & Governance; AI & Application Governance",
+   "domains": [
+    "integration",
+    "governance",
+    "ai_agents",
+    "data",
+    "ai",
+    "fusion_tech"
+   ],
+   "evidence": "resume"
   },
   {
    "id": "UTIL",
    "type": "role",
    "label": "Water company, Dubai (utilities)\nFusion HCM & Payroll Asst. Manager (leadership)\nFeb 2021 – Mar 2025",
-   "fact": "Oracle Fusion HCM and Payroll Assistant Manager at a water company in Dubai (utilities sector), Feb 2021 – Mar 2025. Leadership role: owned business applications design, led the implementation, designed complex solutions, and ran vendor management and change management. Implemented Core HCM, Absence, Performance, Payroll, Benefits and Goals; configured security, workflows, compensation and position hierarchies. Developed fast formulas, VBCS, HDL/PBL uploads and access controls; built OIC services for COSEC biometric/SAP integration, APEX customizations and notifications. Managed vendors, budgets and timelines, led training and change management, executed migrations with governance frameworks and quality controls. Built Power BI dashboards (attrition, leave forecasting, turnover), applied Python algorithms, created OTBI reports and recruitment analytics."
+   "fact": "Oracle Fusion HCM and Payroll Assistant Manager at a water company in Dubai (utilities sector), Feb 2021 – Mar 2025. Leadership role: owned business applications design, led the implementation, designed complex solutions, and ran vendor management and change management. Implemented Core HCM, Absence, Performance, Payroll, Benefits and Goals; configured security, workflows, compensation and position hierarchies. Developed fast formulas, VBCS, HDL/PBL uploads and access controls; built OIC services for COSEC biometric/SAP integration, APEX customizations and notifications. Managed vendors, budgets and timelines, led training and change management, executed migrations with governance frameworks and quality controls. Built Power BI dashboards (attrition, leave forecasting, turnover), applied Python algorithms, created OTBI reports and recruitment analytics.",
+   "ref": "Resume › Professional Experience › Feb 2021 – Mar 2025 (utilities)",
+   "domains": [
+    "hcm",
+    "payroll",
+    "absence",
+    "performance",
+    "fusion",
+    "integration",
+    "sap",
+    "dev",
+    "leadership",
+    "data",
+    "analytics",
+    "powerbi",
+    "fusion_tech"
+   ],
+   "evidence": "resume"
   },
   {
    "id": "AIRLINE",
    "type": "role",
    "label": "Airline, Dubai (aviation, contract)\nSenior Software Engineer\nNov 2018 – Aug 2020",
-   "fact": "Senior Software Engineer at an airline in Dubai (aviation sector, contract via an IT consultancy), Nov 2018 – Aug 2020. Configured EBS HR/Payroll, AME workflows and medical-benefits integrations; built reports, Forms and PL/SQL; ran JIRA incidents, Agile releases and L2/L3 support."
+   "fact": "Senior Software Engineer at an airline in Dubai (aviation sector, contract via an IT consultancy), Nov 2018 – Aug 2020. Configured EBS HR/Payroll, AME workflows and medical-benefits integrations; built reports, Forms and PL/SQL; ran JIRA incidents, Agile releases and L2/L3 support.",
+   "ref": "Resume › Professional Experience › Nov 2018 – Aug 2020 (aviation)",
+   "domains": [
+    "ebs",
+    "hcm",
+    "payroll",
+    "integration",
+    "dev",
+    "pm"
+   ],
+   "evidence": "resume"
   },
   {
    "id": "AIRPORT",
    "type": "role",
    "label": "Airport operator, Dubai (aviation, contract)\nSenior Technical Consultant\nSep 2016 – Apr 2018",
-   "fact": "Senior Technical Consultant at an airport operator in Dubai (aviation sector, contract via an IT consultancy), Sep 2016 – Apr 2018. Led HCM configuration, workflows and PL/SQL; built Kronos and biometric integrations; Tableau predictive dashboards; UAT and HDL/PBL validation."
+   "fact": "Senior Technical Consultant at an airport operator in Dubai (aviation sector, contract via an IT consultancy), Sep 2016 – Apr 2018. Led HCM configuration, workflows and PL/SQL; built Kronos and biometric integrations; Tableau predictive dashboards; UAT and HDL/PBL validation.",
+   "ref": "Resume › Professional Experience › Sep 2016 – Apr 2018 (aviation)",
+   "domains": [
+    "hcm",
+    "integration",
+    "analytics",
+    "data",
+    "dev"
+   ],
+   "evidence": "resume"
   },
   {
    "id": "FREEZONE",
    "type": "role",
    "label": "Free-zone organisations, Dubai (contract)\nOracle HRMS/Payroll Consultant\nDec 2014 – Dec 2015",
-   "fact": "Oracle HRMS/Payroll Consultant for free-zone organisations in Dubai (contract), Dec 2014 – Dec 2015. Migrated HRMS/Payroll R12.2.3 to R12c, built interfaces and reports, led SIT/UAT."
+   "fact": "Oracle HRMS/Payroll Consultant for free-zone organisations in Dubai (contract), Dec 2014 – Dec 2015. Migrated HRMS/Payroll R12.2.3 to R12c, built interfaces and reports, led SIT/UAT.",
+   "ref": "Resume › Professional Experience › Dec 2014 – Dec 2015 (free zone)",
+   "domains": [
+    "ebs",
+    "hcm",
+    "payroll",
+    "data",
+    "integration"
+   ],
+   "evidence": "resume"
   },
   {
    "id": "CONSULT",
    "type": "role",
    "label": "Oracle consulting firm, Chennai & Dubai\nOracle Technical Consultant\nSep 2010 – May 2012",
-   "fact": "Oracle Technical Consultant at an Oracle consulting firm, Chennai and Dubai, Sep 2010 – May 2012. EBS Finance, HRMS, Payroll and Procurement for UAE, US, India and Singapore clients; R11.5.10 to R12.1 report migration."
+   "fact": "Oracle Technical Consultant at an Oracle consulting firm, Chennai and Dubai, Sep 2010 – May 2012. EBS Finance, HRMS, Payroll and Procurement for UAE, US, India and Singapore clients; R11.5.10 to R12.1 report migration.",
+   "ref": "Resume › Professional Experience › Sep 2010 – May 2012",
+   "domains": [
+    "ebs",
+    "finance",
+    "hcm",
+    "payroll",
+    "procurement"
+   ],
+   "evidence": "resume"
   },
   {
    "id": "ITSERV",
    "type": "role",
    "label": "IT services company\nOracle Apps Technical Consultant\nAug 2006 – Aug 2010",
-   "fact": "Oracle Applications Technical Consultant at an IT services company, Aug 2006 – Aug 2010. EBS Finance/HR reports, PL/SQL, SIT/UAT and data conversions."
+   "fact": "Oracle Applications Technical Consultant at an IT services company, Aug 2006 – Aug 2010. EBS Finance/HR reports, PL/SQL, SIT/UAT and data conversions.",
+   "ref": "Resume › Professional Experience › Aug 2006 – Aug 2010",
+   "domains": [
+    "ebs",
+    "finance",
+    "hcm",
+    "data",
+    "dev"
+   ],
+   "evidence": "resume"
   },
   {
    "id": "HL_FUSION",
    "type": "achieve",
    "label": "Oracle Fusion: implementations\n+ key support on 5+ projects",
-   "fact": "Led multiple Oracle Fusion implementations and provided key support on 5+ projects covering HCM Core, Payroll, Absence Management, Goals, Performance, Learning, Recruitment, OTBI/BIP, PAAS/OIC integration, Oracle AI Agent Studio agents, VBCS/VB Studio apps, Redwood UX migration and BPM workflows."
+   "fact": "Led multiple Oracle Fusion implementations and provided key support on 5+ projects covering HCM Core, Payroll, Absence Management, Goals, Performance, Learning, Recruitment, OTBI/BIP, PAAS/OIC integration, Oracle AI Agent Studio agents, VBCS/VB Studio apps, Redwood UX migration and BPM workflows.",
+   "ref": "Resume › Career Highlights › Oracle Fusion",
+   "domains": [
+    "erp",
+    "fusion",
+    "hcm",
+    "payroll",
+    "absence",
+    "performance",
+    "learning",
+    "recruitment",
+    "integration",
+    "ai_agents",
+    "dev",
+    "redwood",
+    "analytics"
+   ],
+   "evidence": "resume"
   },
   {
    "id": "HL_EBS",
    "type": "achieve",
    "label": "Oracle EBS: 4+ implementations,\n10+ support projects",
-   "fact": "Delivered 4+ Oracle EBS implementations and 10+ support projects across global clients using HRMS, Payroll, WIP, SCM, Purchasing, Finance, AME, OLM and Self Service; managed R11.5.10, R12.1, R12.2.3 and R12c migrations."
+   "fact": "Delivered 4+ Oracle EBS implementations and 10+ support projects across global clients using HRMS, Payroll, WIP, SCM, Purchasing, Finance, AME, OLM and Self Service; managed R11.5.10, R12.1, R12.2.3 and R12c migrations.",
+   "ref": "Resume › Career Highlights › Oracle EBS",
+   "domains": [
+    "erp",
+    "ebs",
+    "hcm",
+    "payroll",
+    "scm",
+    "procurement",
+    "finance",
+    "learning",
+    "data"
+   ],
+   "evidence": "resume"
   },
   {
    "id": "HL_DEV",
    "type": "achieve",
    "label": "20+ custom solutions",
-   "fact": "Developed 20+ custom solutions using VBCS, PL/SQL, Fast Formula, XML/OTBI reports, Forms customization, SQL, database tuning, custom PLL and REST APIs."
+   "fact": "Developed 20+ custom solutions using VBCS, PL/SQL, Fast Formula, XML/OTBI reports, Forms customization, SQL, database tuning, custom PLL and REST APIs.",
+   "ref": "Resume › Career Highlights › Technical Development",
+   "domains": [
+    "dev",
+    "analytics"
+   ],
+   "evidence": "resume"
   },
   {
    "id": "HL_ANALYTICS",
    "type": "achieve",
    "label": "15+ analytics / AI-ML solutions",
-   "fact": "Created 15+ analytics solutions using Oracle Agents, Power BI, Python and Tableau for predictive modelling, machine learning, deep learning forecasting, interactive dashboards and executive visualisations."
+   "fact": "Created 15+ analytics solutions using Oracle Agents, Power BI, Python and Tableau for predictive modelling, machine learning, deep learning forecasting, interactive dashboards and executive visualisations.",
+   "ref": "Resume › Career Highlights › Advanced Analytics & AI/ML",
+   "domains": [
+    "analytics",
+    "ai"
+   ],
+   "evidence": "resume"
   },
   {
    "id": "HL_INTEG",
    "type": "achieve",
    "label": "8+ integrations",
-   "fact": "Designed and implemented 8+ integration points connecting OIC services, PAAS components, Kronos, biometric systems, SAP Financials, medical benefits systems and ETL/TIBCO processes."
+   "fact": "Designed and implemented 8+ integration points connecting OIC services, PAAS components, Kronos, biometric systems, SAP Financials, medical benefits systems and ETL/TIBCO processes.",
+   "ref": "Resume › Career Highlights › Integration & Systems",
+   "domains": [
+    "integration",
+    "sap"
+   ],
+   "evidence": "resume"
   },
   {
    "id": "HL_DATA",
    "type": "achieve",
    "label": "12+ major data migrations",
-   "fact": "Managed 12+ major data migrations using HDL and SQL Loader, with data cleansing, transformation, governance frameworks, quality controls and validation rules."
+   "fact": "Managed 12+ major data migrations using HDL and SQL Loader, with data cleansing, transformation, governance frameworks, quality controls and validation rules.",
+   "ref": "Resume › Career Highlights › Data Management",
+   "domains": [
+    "data",
+    "governance"
+   ],
+   "evidence": "resume"
   },
   {
    "id": "HL_LEAD",
    "type": "achieve",
    "label": "Led 7+ cross-functional teams",
-   "fact": "Led 7+ cross-functional teams using Agile, JIRA and AIMS; owned UAT coordination, vendor management, budgeting and change management."
+   "fact": "Led 7+ cross-functional teams using Agile, JIRA and AIMS; owned UAT coordination, vendor management, budgeting and change management.",
+   "ref": "Resume › Career Highlights › Programme & Vendor Leadership",
+   "domains": [
+    "leadership",
+    "pm"
+   ],
+   "evidence": "resume"
   },
   {
    "id": "SK_AI",
    "type": "skill",
    "label": "AI & Generative AI",
-   "fact": "Oracle AI Agent Studio, AI agents; RAG (embeddings, vector search, multi-query rewrite, reranking); local LLMs (Llama via Ollama); prompt engineering; Python, Streamlit."
+   "fact": "Oracle AI Agent Studio, AI agents; RAG (embeddings, vector search, multi-query rewrite, reranking); local LLMs (Llama via Ollama); prompt engineering; Python, Streamlit.",
+   "ref": "Resume › Skills › AI & Generative AI",
+   "domains": [
+    "genai",
+    "ai_agents",
+    "ai"
+   ],
+   "evidence": "resume"
   },
   {
    "id": "SK_RAI",
    "type": "skill",
    "label": "Responsible AI &\nData Governance",
-   "fact": "Guardrails and refusals; grounding and citation checks; consent-aware AI, audit trail; human-in-the-loop decisions; MDM (matching, survivorship, golden records, lineage); knowledge graphs (networkx, Neo4j)."
+   "fact": "Guardrails and refusals; grounding and citation checks; consent-aware AI, audit trail; human-in-the-loop decisions; MDM (matching, survivorship, golden records, lineage); knowledge graphs (networkx, Neo4j).",
+   "ref": "Resume › Skills › Responsible AI & Data Governance",
+   "domains": [
+    "governance",
+    "genai",
+    "data",
+    "ai"
+   ],
+   "evidence": "resume"
   },
   {
    "id": "SK_APPS",
    "type": "skill",
    "label": "Enterprise Applications\n(18+ yrs)",
-   "fact": "Oracle Fusion HCM: Core HCM, Absence, Payroll, Learning, Recruitment, Performance, Goals, Benefits. Oracle EBS HRMS, Payroll, Finance, Procurement, SCM. 18+ years."
+   "fact": "Oracle Fusion HCM: Core HCM, Absence, Payroll, Learning, Recruitment, Performance, Goals, Benefits. Oracle EBS HRMS, Payroll, Finance, Procurement, SCM. 18+ years.",
+   "ref": "Resume › Skills › Enterprise Applications",
+   "domains": [
+    "erp",
+    "fusion",
+    "ebs",
+    "hcm",
+    "payroll",
+    "absence",
+    "learning",
+    "recruitment",
+    "performance",
+    "finance",
+    "procurement",
+    "scm"
+   ],
+   "evidence": "resume"
   },
   {
    "id": "SK_TECH",
    "type": "skill",
    "label": "Platform & Technical\n(15+ yrs)",
-   "fact": "VB Studio/VBCS, Redwood UX, OIC/PaaS, REST APIs; BIP/OTBI, HDL, Fast Formula, AME; PL/SQL, SQL, tuning, Unix, Forms. 15+ years."
+   "fact": "VB Studio/VBCS, Redwood UX, OIC/PaaS, REST APIs; BIP/OTBI, HDL, Fast Formula, AME; PL/SQL, SQL, tuning, Unix, Forms. 15+ years.",
+   "ref": "Resume › Skills › Platform & Technical",
+   "domains": [
+    "dev",
+    "integration",
+    "redwood",
+    "analytics",
+    "data"
+   ],
+   "evidence": "resume"
   },
   {
    "id": "SK_LEAD",
    "type": "skill",
    "label": "Leadership & Delivery",
-   "fact": "Vendor management, budgeting; change management, data governance; Agile, JIRA, UAT, AIMS; Power BI, OAC, Tableau."
+   "fact": "Vendor management, budgeting; change management, data governance; Agile, JIRA, UAT, AIMS; Power BI, OAC, Tableau.",
+   "ref": "Resume › Skills › Leadership & Delivery",
+   "domains": [
+    "leadership",
+    "pm",
+    "governance",
+    "analytics"
+   ],
+   "evidence": "resume"
   },
   {
    "id": "NEGIQ",
    "type": "project",
    "label": "NegotiateIQ (individual PoC)\n2026",
-   "fact": "NegotiateIQ, an individual AI proof-of-concept (PoC), 2026: a local RAG copilot (Ollama, Streamlit) coaching HR executives on salary offers for UAE healthcare hires, built from 39 expert transcripts and pay policy; gives cited answers and refused 3/3 unsafe requests."
+   "fact": "NegotiateIQ, an individual AI proof-of-concept (PoC), 2026: a local RAG copilot (Ollama, Streamlit) coaching HR executives on salary offers for UAE healthcare hires, built from 39 expert transcripts and pay policy; gives cited answers and refused 3/3 unsafe requests.",
+   "ref": "Resume › Projects › AI Proof-of-Concept Prototypes",
+   "domains": [
+    "poc",
+    "genai",
+    "governance",
+    "ai"
+   ],
+   "evidence": "resume"
   },
   {
    "id": "MOMENTUM",
    "type": "project",
    "label": "Momentum AI (PoC)\n2026",
-   "fact": "Momentum AI, an AI proof-of-concept (PoC), 2026: a GenAI assistant guiding bank relationship managers using consented data only. Meera built its master-data layer: golden records from 5 systems, live consent rules and a knowledge graph; 9/9 checks passed."
+   "fact": "Momentum AI, an AI proof-of-concept (PoC), 2026: a GenAI assistant guiding bank relationship managers using consented data only. Meera built its master-data layer: golden records from 5 systems, live consent rules and a knowledge graph; 9/9 checks passed.",
+   "ref": "Resume › Projects › AI Proof-of-Concept Prototypes",
+   "domains": [
+    "poc",
+    "genai",
+    "governance",
+    "data",
+    "ai"
+   ],
+   "evidence": "resume"
+  },
+  {
+   "id": "CUR_SCM_OCR",
+   "type": "achieve",
+   "label": "Fusion SCM – OCR integration support",
+   "fact": "Supported an Oracle Fusion SCM integration involving OCR processing, in her current role at an international hospital in Dubai (healthcare).",
+   "ref": "Confirmed by Meera, 13 Dec 2026 (not in the resume text)",
+   "domains": [
+    "scm",
+    "ocr",
+    "integration",
+    "fusion",
+    "fusion_tech"
+   ],
+   "evidence": "confirmed"
+  },
+  {
+   "id": "CUR_OAC",
+   "type": "achieve",
+   "label": "Oracle Analytics Cloud (OAC)",
+   "fact": "Has Oracle Analytics Cloud (OAC) experience in her current role at an international hospital in Dubai (healthcare).",
+   "ref": "Confirmed by Meera, 13 Dec 2026; resume › current role › Apps & Dashboards mentions OAC dashboards",
+   "domains": [
+    "oac",
+    "analytics"
+   ],
+   "evidence": "confirmed"
+  },
+  {
+   "id": "UTIL_PBI",
+   "type": "achieve",
+   "label": "Microsoft Power BI",
+   "fact": "Has Microsoft Power BI experience from her role at a water company in Dubai (utilities).",
+   "ref": "Confirmed by Meera, 13 Dec 2026; resume › utilities role › HR Analytics mentions Power BI dashboards",
+   "domains": [
+    "powerbi",
+    "analytics"
+   ],
+   "evidence": "confirmed"
+  },
+  {
+   "id": "EBS_SCM",
+   "type": "achieve",
+   "label": "Oracle EBS supply chain",
+   "fact": "Has historical Oracle EBS supply chain (SCM) experience, including purchasing, from her earlier Oracle EBS work.",
+   "ref": "Confirmed by Meera, 13 Dec 2026; resume › Career Highlights › Oracle EBS lists SCM, WIP and Purchasing",
+   "domains": [
+    "scm",
+    "procurement",
+    "ebs",
+    "erp"
+   ],
+   "evidence": "confirmed"
   },
   {
    "id": "DBA",
    "type": "edu",
    "label": "DBA – Emerging Tech / GenAI\nGolden Gate University (2026–2029)",
-   "fact": "Doctor of Business Administration (DBA) in Emerging Technologies / Generative AI at Golden Gate University, currently enrolled, 2026 – 2029."
+   "fact": "Doctor of Business Administration (DBA) in Emerging Technologies / Generative AI at Golden Gate University, currently enrolled, 2026 – 2029.",
+   "ref": "Resume › Education",
+   "domains": [],
+   "evidence": "resume"
   },
   {
    "id": "PGDM",
    "type": "edu",
    "label": "PGDM – Information Technology\nBIMTECH, 2022",
-   "fact": "PGDM in Information Technology, 2022, BIMTECH (Birla Institute of Management Technology, COOLS)."
+   "fact": "PGDM in Information Technology, 2022, BIMTECH (Birla Institute of Management Technology, COOLS).",
+   "ref": "Resume › Education",
+   "domains": [],
+   "evidence": "resume"
   },
   {
    "id": "BE",
    "type": "edu",
    "label": "B.E. Computer Science\nAnna University, 2006",
-   "fact": "Bachelor of Engineering in Computer Science and Engineering, 2006, Sengunthar Engineering College, Anna University."
+   "fact": "Bachelor of Engineering in Computer Science and Engineering, 2006, Sengunthar Engineering College, Anna University.",
+   "ref": "Resume › Education",
+   "domains": [],
+   "evidence": "resume"
   },
   {
    "id": "CERT_ORA",
    "type": "cert",
    "label": "Oracle certifications",
-   "fact": "Oracle HCM Business Process Certified Foundations Associate; Oracle Cloud Infrastructure 2023 Certified Foundations Associate."
+   "fact": "Oracle HCM Business Process Certified Foundations Associate; Oracle Cloud Infrastructure 2023 Certified Foundations Associate.",
+   "ref": "Resume › Certifications & Training",
+   "domains": [
+    "hcm"
+   ],
+   "evidence": "resume"
   },
   {
    "id": "CERT_OTHER",
    "type": "cert",
    "label": "Other training",
-   "fact": "Data Analysis and Machine Learning (London International Studies and Research Centre); Agile Methodology training (aviation employer); certification course on Project Management (edX MOOC); PMP in progress."
+   "fact": "Data Analysis and Machine Learning (London International Studies and Research Centre); Agile Methodology training (aviation employer); certification course on Project Management (edX MOOC); PMP in progress.",
+   "ref": "Resume › Certifications & Training",
+   "domains": [
+    "pm",
+    "analytics"
+   ],
+   "evidence": "resume"
   }
  ],
  "edges": [
@@ -285,6 +629,26 @@
    "from": "CUR",
    "to": "CUR_GOV",
    "label": "governs"
+  },
+  {
+   "from": "CUR",
+   "to": "CUR_SCM_OCR",
+   "label": "supported"
+  },
+  {
+   "from": "CUR",
+   "to": "CUR_OAC",
+   "label": "uses"
+  },
+  {
+   "from": "UTIL",
+   "to": "UTIL_PBI",
+   "label": "used"
+  },
+  {
+   "from": "HL_EBS",
+   "to": "EBS_SCM",
+   "label": "includes"
   },
   {
    "from": "MEERA",
@@ -563,6 +927,22 @@
    930,
    -180
   ],
+  "CUR_SCM_OCR": [
+   930,
+   -85
+  ],
+  "CUR_OAC": [
+   930,
+   10
+  ],
+  "UTIL_PBI": [
+   930,
+   130
+  ],
+  "EBS_SCM": [
+   -820,
+   -240
+  ],
   "HL_FUSION": [
    -560,
    -360
@@ -666,5 +1046,1256 @@
    0,
    300
   ]
- ]
+ ],
+ "domains": {
+  "scm": {
+   "label": "Oracle SCM (supply chain)",
+   "re": "\\b(scm|supply[- ]?chain|suply chain|supplychain|wip|work in process)\\b",
+   "terms": "scm wip supply chain"
+  },
+  "procurement": {
+   "label": "Procurement / Purchasing",
+   "re": "\\b(procurement|procure\\w*|purchasing|purchase|p2p|procure to pay)\\b",
+   "terms": "procurement purchasing"
+  },
+  "inventory": {
+   "label": "Inventory",
+   "re": "\\b(inventory|inventories|warehouse|stock)\\b",
+   "terms": "inventory"
+  },
+  "order": {
+   "label": "Order Management",
+   "re": "\\b(order management|order to cash|o2c|om module)\\b",
+   "terms": "order"
+  },
+  "finance": {
+   "label": "Finance",
+   "re": "\\b(finance|financials?|gl|general ledger|accounts? payable|accounts? receivable|ap|ar)\\b",
+   "terms": "finance financials"
+  },
+  "sap": {
+   "label": "SAP",
+   "re": "\\bsap\\b",
+   "terms": "sap"
+  },
+  "payroll": {
+   "label": "Payroll",
+   "re": "\\b(payroll|payslips?|pay ?roll)\\b",
+   "terms": "payroll payslip"
+  },
+  "recruitment": {
+   "label": "Recruitment",
+   "re": "\\b(recruit\\w*|orc|talent acquisition|hiring process|candidate\\w*)\\b",
+   "terms": "recruitment recruiting candidate"
+  },
+  "learning": {
+   "label": "Learning (LMS)",
+   "re": "\\b(learning|lms|olm|scorm|training module)\\b",
+   "terms": "learning lms olm scorm"
+  },
+  "performance": {
+   "label": "Performance & Goals",
+   "re": "\\b(performance management|performance|goals?|appraisal\\w*)\\b",
+   "terms": "performance goals ratings"
+  },
+  "absence": {
+   "label": "Absence",
+   "re": "\\b(absence\\w*|leave management|leave)\\b",
+   "terms": "absence leave"
+  },
+  "hcm": {
+   "label": "Oracle HCM / HR",
+   "re": "\\b(hcm|hr|hrms|hris|human resources?|human capital|core hr|core hcm)\\b",
+   "terms": "hcm hrms hr core"
+  },
+  "ebs": {
+   "label": "Oracle EBS",
+   "re": "\\b(ebs|e-business suite|e business suite|r12\\w*|11i)\\b",
+   "terms": "ebs r12"
+  },
+  "fusion": {
+   "label": "Oracle Fusion Cloud",
+   "re": "\\b(fusion|oracle cloud|saas)\\b",
+   "terms": "fusion"
+  },
+  "integration": {
+   "label": "Integrations / OIC",
+   "re": "\\b(oic|integration\\w*|interfaces?|api\\w*|rest|paas|middleware|tibco|kronos|biometric)\\b",
+   "terms": "oic integration integrations interfaces rest biometric kronos"
+  },
+  "redwood": {
+   "label": "Redwood UX",
+   "re": "\\b(redwood)\\b",
+   "terms": "redwood"
+  },
+  "ai_agents": {
+   "label": "AI agents in Oracle",
+   "re": "\\b(ai agents?|agent studio|agents?)\\b",
+   "terms": "agent agents studio"
+  },
+  "genai": {
+   "label": "Generative AI / RAG",
+   "re": "\\b(genai|gen ai|generative|rag|llm\\w*|gpt|ollama|llama|embedding\\w*|vector)\\b",
+   "terms": "rag generative llm ollama"
+  },
+  "poc": {
+   "label": "AI proof-of-concepts",
+   "re": "\\b(pocs?|proofs? of concept|proof-of-concept|prototypes?)\\b",
+   "terms": "proof-of-concept poc"
+  },
+  "analytics": {
+   "label": "Analytics & reporting",
+   "re": "\\b(analytics|dashboards?|power ?bi|oac|otbi|bip|tableau|report\\w*|bi)\\b",
+   "terms": "analytics dashboards power oac otbi tableau reports"
+  },
+  "data": {
+   "label": "Data migration & governance",
+   "re": "\\b(data migration\\w*|migrations?|hdl|conversion\\w*|data quality|mdm|master data)\\b",
+   "terms": "migration migrations hdl data"
+  },
+  "dev": {
+   "label": "Custom development",
+   "re": "\\b(vbcs|vb studio|pl/?sql|fast formula|forms|apex|custom solutions?|custom development|extensions?)\\b",
+   "terms": "vbcs pl/sql formula custom"
+  },
+  "governance": {
+   "label": "AI & data governance",
+   "re": "\\b(governance|responsible ai|guardrails?|role-based|access control|consent|audit)\\b",
+   "terms": "governance role-based guardrails consent audit"
+  },
+  "leadership": {
+   "label": "Leadership & delivery",
+   "re": "\\b(leadership|leader\\w*|led|leads|managed (teams?|people|vendors?)|vendor\\w*|change management|stakeholder\\w*|cross-functional)\\b",
+   "terms": "led lead leadership vendor budgeting change teams"
+  },
+  "pm": {
+   "label": "Project management",
+   "re": "\\b(project management|programme management|program management|pmp|agile|jira|scrum|uat)\\b",
+   "terms": "agile jira uat project pmp"
+  },
+  "ocr": {
+   "label": "OCR and document processing",
+   "re": "\\b(ocr|optical character|document processing|document understanding|scanned documents?|intelligent document)\\b",
+   "terms": "ocr"
+  },
+  "powerbi": {
+   "label": "Microsoft Power BI",
+   "re": "\\b(power ?bi|pbi)\\b",
+   "terms": "power bi"
+  },
+  "oac": {
+   "label": "Oracle Analytics Cloud",
+   "re": "\\b(oac|oracle analytics cloud|oracle analytics)\\b",
+   "terms": "oac analytics cloud"
+  },
+  "fusion_tech": {
+   "label": "Oracle Fusion technical",
+   "re": "\\b(fusion technical|technical expertise|technical experience|technical skills|oracle technical|extensions?|technical work)\\b",
+   "terms": "oic vbcs rest bip otbi hdl formula"
+  },
+  "erp": {
+   "label": "Oracle ERP (Fusion and EBS)",
+   "re": "\\b(erp|enterprise resource planning|oracle applications|oracle apps|enterprise applications?)\\b",
+   "terms": "oracle fusion ebs implementations applications"
+  },
+  "ai": {
+   "label": "AI",
+   "re": "\\b(ai|artificial intelligence|machine learning|ml)\\b",
+   "terms": "ai agent agents rag generative machine learning"
+  },
+  "transformation": {
+   "label": "Digital transformation",
+   "re": "\\b(digital transformation|transformation)\\b",
+   "terms": "transformation redwood ai"
+  }
+ },
+ "domainNotes": {
+  "sap": "The resume documents integrations with SAP (SAP Financials, and COSEC biometric/SAP through OIC). It doesn't describe SAP module implementation work.",
+  "scm": "SCM, WIP and Purchasing are listed among the Oracle EBS modules used; specific SCM projects aren't named in the published profile.",
+  "inventory": "The resume lists Oracle EBS SCM and WIP among the modules used, but doesn't name Inventory."
+ },
+ "projects": [
+  {
+   "project_id": "P_REDWOOD",
+   "project_name": "Redwood UX migration",
+   "evidence_ids": [
+    "CUR_REDWOOD"
+   ],
+   "domains": [
+    "erp",
+    "redwood",
+    "hcm",
+    "fusion",
+    "absence",
+    "payroll",
+    "learning",
+    "recruitment",
+    "performance",
+    "transformation"
+   ],
+   "organisation": "International hospital, Dubai",
+   "industry": "Healthcare",
+   "role": "Independently led it, with no Systems Integrator, owning scope, role security and quarterly patch regression",
+   "project_type": "Oracle Fusion HCM UX migration (multi-phase)",
+   "business_problem": null,
+   "solution": "Multi-phase migration to Redwood UX across Core HCM, Absence, Payroll, Learning, Recruitment and Performance",
+   "responsibilities": [
+    "Scope",
+    "Role security",
+    "Quarterly patch regression",
+    "Fixing Redwood defects (Submit action without ojAction binding; VB Studio canvas failure after the 26A patch; payslip generation via BIP template path and Oracle SR; SCORM playback in Learning)"
+   ],
+   "technologies": [
+    "Oracle Fusion HCM",
+    "Redwood UX",
+    "VB Studio",
+    "BIP"
+   ],
+   "modules": [
+    "Core HCM",
+    "Absence",
+    "Payroll",
+    "Learning",
+    "Recruitment",
+    "Performance"
+   ],
+   "business_impact": "Delivered without a Systems Integrator",
+   "measurable_outcomes": [],
+   "implementation_status": "Led (current role)",
+   "timeline": "Current role (Jun 2025 – present); exact dates not documented",
+   "keywords": [
+    "redwood"
+   ],
+   "detail_level": "detailed",
+   "kind": "project",
+   "knowledge": [
+    "K_REDWOOD"
+   ],
+   "not_documented": [],
+   "architecture": null,
+   "verified_by": "Resume",
+   "period": "current",
+   "org_id": "CUR",
+   "source_reference": "Resume › Professional Experience › current role › Redwood UX Migration"
+  },
+  {
+   "project_id": "P_RAG_ASSIST",
+   "project_name": "RAG-based HR self-service assistant",
+   "evidence_ids": [
+    "CUR_AI"
+   ],
+   "domains": [
+    "genai",
+    "ai_agents",
+    "hcm",
+    "transformation",
+    "ai"
+   ],
+   "organisation": "International hospital, Dubai",
+   "industry": "Healthcare",
+   "role": "Architected it",
+   "project_type": "AI in production",
+   "business_problem": "HR help-desk inquiries",
+   "solution": "A RAG-based HR self-service assistant on Fusion HCM data",
+   "responsibilities": [
+    "Architecture"
+   ],
+   "technologies": [
+    "RAG",
+    "Oracle Fusion HCM data"
+   ],
+   "modules": [],
+   "business_impact": "Cut help-desk inquiries by 40%",
+   "measurable_outcomes": [
+    "Help-desk inquiries down 40%"
+   ],
+   "implementation_status": "production",
+   "timeline": "Current role (Jun 2025 – present)",
+   "keywords": [
+    "rag assistant",
+    "hr assistant",
+    "self-service",
+    "help-desk",
+    "helpdesk"
+   ],
+   "detail_level": "partial",
+   "kind": "project",
+   "knowledge": [],
+   "not_documented": [],
+   "architecture": null,
+   "verified_by": "Resume",
+   "period": "current",
+   "org_id": "CUR",
+   "source_reference": "Resume › Professional Experience › current role › AI Agents (Oracle AI Agent Studio)"
+  },
+  {
+   "project_id": "P_AGENTS",
+   "project_name": "Oracle AI Agent Studio agents",
+   "evidence_ids": [
+    "CUR_AI",
+    "CUR_GOV"
+   ],
+   "domains": [
+    "ai_agents",
+    "hcm",
+    "absence",
+    "recruitment",
+    "governance",
+    "transformation",
+    "ai"
+   ],
+   "organisation": "International hospital, Dubai",
+   "industry": "Healthcare",
+   "role": "Deployed the production agents and built the custom agents; set up role-based access for module-wise AI agents",
+   "project_type": "AI in production",
+   "business_problem": null,
+   "solution": "Production agents: Leave Assistant, Workforce Operations Absence Analyst, Policy RAG, Workflow Agent. Custom 26C agents built for Recruitment candidate screening and clinical staffing (physician/nurse position, location, absence)",
+   "responsibilities": [
+    "Deployment",
+    "Debugging agent workflows via exported .wf JSON",
+    "Business-user enablement demos",
+    "Role-based access for module-wise AI agents"
+   ],
+   "technologies": [
+    "Oracle AI Agent Studio",
+    "Oracle Fusion HCM"
+   ],
+   "modules": [
+    "Absence",
+    "Recruitment"
+   ],
+   "business_impact": null,
+   "measurable_outcomes": [],
+   "implementation_status": "production (the four named agents); custom 26C agents built (production status not stated)",
+   "timeline": "Current role (Jun 2025 – present)",
+   "keywords": [
+    "agent studio",
+    "leave assistant",
+    "policy rag",
+    "workflow agent",
+    "absence analyst",
+    "oracle ai agents",
+    "custom agents"
+   ],
+   "detail_level": "partial",
+   "kind": "project",
+   "knowledge": [],
+   "not_documented": [],
+   "architecture": null,
+   "verified_by": "Resume",
+   "period": "current",
+   "org_id": "CUR",
+   "source_reference": "Resume › Professional Experience › current role › AI Agents (Oracle AI Agent Studio); Resume › Professional Experience › current role › Integration & Governance; AI & Application Governance"
+  },
+  {
+   "project_id": "P_APPS",
+   "project_name": "VBCS apps and HR dashboard",
+   "evidence_ids": [
+    "CUR_APPS"
+   ],
+   "domains": [
+    "dev",
+    "analytics",
+    "hcm",
+    "absence"
+   ],
+   "organisation": "International hospital, Dubai",
+   "industry": "Healthcare",
+   "role": "Built and designed them",
+   "project_type": "Custom applications and analytics",
+   "business_problem": null,
+   "solution": "Permission Log app on EFF (PER_PERSON_EIT_EFF) with a VBCS front-end via the workersEFF REST API; clinical staffing and Symptoms Analysis apps; an AI Agent Studio-powered VBCS HR dashboard using BIP Person and Absence reports as REST sources, with no OAC licence; 10+ OAC/Power BI dashboards and BIP/OTBI reports for the C-suite",
+   "responsibilities": [],
+   "technologies": [
+    "VB Studio / VBCS",
+    "REST",
+    "BIP",
+    "OTBI",
+    "OAC",
+    "Power BI"
+   ],
+   "modules": [
+    "Absence"
+   ],
+   "business_impact": "HR dashboard built with no OAC licence",
+   "measurable_outcomes": [],
+   "implementation_status": "Built",
+   "timeline": "Current role (Jun 2025 – present)",
+   "keywords": [
+    "permission log",
+    "vbcs app",
+    "vbcs apps",
+    "hr dashboard",
+    "symptoms analysis"
+   ],
+   "detail_level": "partial",
+   "kind": "project",
+   "knowledge": [],
+   "not_documented": [],
+   "architecture": null,
+   "verified_by": "Resume",
+   "period": "current",
+   "org_id": "CUR",
+   "source_reference": "Resume › Professional Experience › current role › Apps & Dashboards"
+  },
+  {
+   "project_id": "P_GAP",
+   "project_name": "45-point HCM gap analysis",
+   "evidence_ids": [
+    "CUR_HCM"
+   ],
+   "domains": [
+    "hcm"
+   ],
+   "organisation": "International hospital, Dubai",
+   "industry": "Healthcare",
+   "role": "Delivered it",
+   "project_type": "Assessment",
+   "business_problem": null,
+   "solution": "A 45-point HCM gap analysis covering Compensation, Benefits, Workforce Health and Redwood enablement",
+   "responsibilities": [],
+   "technologies": [
+    "Oracle Fusion HCM"
+   ],
+   "modules": [
+    "Compensation",
+    "Benefits",
+    "Workforce Health"
+   ],
+   "business_impact": null,
+   "measurable_outcomes": [
+    "45 points identified"
+   ],
+   "implementation_status": "Delivered",
+   "timeline": "Current role (Jun 2025 – present)",
+   "keywords": [
+    "gap analysis"
+   ],
+   "detail_level": "summary_only",
+   "kind": "project",
+   "knowledge": [],
+   "not_documented": [],
+   "architecture": null,
+   "verified_by": "Resume",
+   "period": "current",
+   "org_id": "CUR",
+   "source_reference": "Resume › Professional Experience › current role › HCM 360° Modules & Support"
+  },
+  {
+   "project_id": "P_OIC",
+   "project_name": "OIC integration architecture",
+   "evidence_ids": [
+    "CUR_GOV"
+   ],
+   "domains": [
+    "integration",
+    "governance",
+    "data"
+   ],
+   "organisation": "International hospital, Dubai",
+   "industry": "Healthcare",
+   "role": "Designed it",
+   "project_type": "Integration architecture",
+   "business_problem": null,
+   "solution": "OIC architecture connecting Fusion with biometric systems, SharePoint and Azure Functions; data governance across 5+ HDL load cycles",
+   "responsibilities": [
+    "Architecture design",
+    "Data governance"
+   ],
+   "technologies": [
+    "Oracle Integration Cloud",
+    "SharePoint",
+    "Azure Functions",
+    "HDL"
+   ],
+   "modules": [],
+   "business_impact": null,
+   "measurable_outcomes": [],
+   "implementation_status": "Designed and established",
+   "timeline": "Current role (Jun 2025 – present)",
+   "keywords": [
+    "oic architecture",
+    "sharepoint",
+    "azure functions"
+   ],
+   "detail_level": "partial",
+   "kind": "project",
+   "knowledge": [
+    "K_OIC"
+   ],
+   "not_documented": [],
+   "architecture": "OIC architecture connecting Fusion with biometric systems, SharePoint and Azure Functions",
+   "verified_by": "Resume",
+   "period": "current",
+   "org_id": "CUR",
+   "source_reference": "Resume › Professional Experience › current role › Integration & Governance; AI & Application Governance"
+  },
+  {
+   "project_id": "P_UTIL_FUSION",
+   "project_name": "Oracle Fusion HCM and Payroll implementation (utilities)",
+   "evidence_ids": [
+    "UTIL"
+   ],
+   "domains": [
+    "erp",
+    "hcm",
+    "payroll",
+    "absence",
+    "performance",
+    "fusion",
+    "integration",
+    "leadership"
+   ],
+   "organisation": "Water company, Dubai",
+   "industry": "Utilities",
+   "role": "Oracle Fusion HCM and Payroll Assistant Manager (leadership): owned business applications design and led the implementation",
+   "project_type": "Oracle Fusion implementation",
+   "business_problem": null,
+   "solution": "Implemented Core HCM, Absence, Performance, Payroll, Benefits and Goals; configured security, workflows, compensation and position hierarchies",
+   "responsibilities": [
+    "Vendors, budgets and timelines",
+    "Training and change management",
+    "Migrations with governance frameworks and quality controls",
+    "OIC services for COSEC biometric/SAP integration",
+    "Fast formulas, VBCS, HDL/PBL uploads, APEX"
+   ],
+   "technologies": [
+    "Oracle Fusion HCM",
+    "OIC",
+    "VBCS",
+    "HDL/PBL",
+    "APEX",
+    "Power BI",
+    "Python",
+    "OTBI"
+   ],
+   "modules": [
+    "Core HCM",
+    "Absence",
+    "Performance",
+    "Payroll",
+    "Benefits",
+    "Goals"
+   ],
+   "business_impact": null,
+   "measurable_outcomes": [],
+   "implementation_status": "Implemented",
+   "timeline": "Feb 2021 – Mar 2025",
+   "keywords": [
+    "utilities",
+    "water company"
+   ],
+   "detail_level": "partial",
+   "kind": "project",
+   "knowledge": [],
+   "not_documented": [],
+   "architecture": null,
+   "verified_by": "Resume",
+   "period": "historical",
+   "org_id": "UTIL",
+   "source_reference": "Resume › Professional Experience › Feb 2021 – Mar 2025 (utilities)"
+  },
+  {
+   "project_id": "P_EBS_UPGRADE",
+   "project_name": "Oracle HRMS/Payroll R12.2.3 to R12c migration (free zone)",
+   "evidence_ids": [
+    "FREEZONE"
+   ],
+   "domains": [
+    "erp",
+    "ebs",
+    "hcm",
+    "payroll",
+    "data"
+   ],
+   "organisation": "Free-zone organisations, Dubai",
+   "industry": "Free zone",
+   "role": "Oracle HRMS/Payroll Consultant: migrated it, built interfaces and reports, led SIT/UAT",
+   "project_type": "Oracle EBS upgrade",
+   "business_problem": null,
+   "solution": "Migrated HRMS/Payroll R12.2.3 to R12c",
+   "responsibilities": [
+    "Interfaces and reports",
+    "SIT/UAT lead"
+   ],
+   "technologies": [
+    "Oracle EBS"
+   ],
+   "modules": [
+    "HRMS",
+    "Payroll"
+   ],
+   "business_impact": null,
+   "measurable_outcomes": [],
+   "implementation_status": "Completed",
+   "timeline": "Dec 2014 – Dec 2015",
+   "keywords": [
+    "r12c",
+    "r12.2.3"
+   ],
+   "detail_level": "partial",
+   "kind": "project",
+   "knowledge": [],
+   "not_documented": [],
+   "architecture": null,
+   "verified_by": "Resume",
+   "period": "historical",
+   "org_id": "FREEZONE",
+   "source_reference": "Resume › Professional Experience › Dec 2014 – Dec 2015 (free zone)"
+  },
+  {
+   "project_id": "P_NEGIQ",
+   "project_name": "NegotiateIQ",
+   "evidence_ids": [
+    "NEGIQ"
+   ],
+   "domains": [
+    "poc",
+    "genai",
+    "governance",
+    "ai"
+   ],
+   "organisation": null,
+   "industry": "Healthcare HR (use case)",
+   "role": "Built it (individual PoC)",
+   "project_type": "AI proof-of-concept (PoC)",
+   "business_problem": "Coaching HR executives on salary offers for UAE healthcare hires",
+   "solution": "A local RAG copilot built from 39 expert transcripts and pay policy, giving cited answers",
+   "responsibilities": [],
+   "technologies": [
+    "RAG",
+    "Ollama",
+    "Streamlit"
+   ],
+   "modules": [],
+   "business_impact": null,
+   "measurable_outcomes": [
+    "Refused 3/3 unsafe requests"
+   ],
+   "implementation_status": "poc",
+   "timeline": "2026",
+   "keywords": [
+    "negotiateiq",
+    "negotiate iq",
+    "salary negotiation"
+   ],
+   "detail_level": "detailed",
+   "kind": "project",
+   "knowledge": [],
+   "not_documented": [],
+   "architecture": null,
+   "verified_by": "Resume",
+   "period": "historical",
+   "org_id": null,
+   "source_reference": "Resume › Projects › AI Proof-of-Concept Prototypes"
+  },
+  {
+   "project_id": "P_MOMENTUM",
+   "project_name": "Momentum AI",
+   "evidence_ids": [
+    "MOMENTUM"
+   ],
+   "domains": [
+    "poc",
+    "genai",
+    "governance",
+    "data",
+    "ai"
+   ],
+   "organisation": null,
+   "industry": "Banking (use case)",
+   "role": "Built its master-data layer (her part of the PoC)",
+   "project_type": "AI proof-of-concept (PoC)",
+   "business_problem": "Guiding bank relationship managers using consented data only",
+   "solution": "A GenAI assistant; Meera's master-data layer: golden records from 5 systems, live consent rules and a knowledge graph",
+   "responsibilities": [
+    "Master-data layer"
+   ],
+   "technologies": [
+    "GenAI",
+    "MDM",
+    "Knowledge graph"
+   ],
+   "modules": [],
+   "business_impact": null,
+   "measurable_outcomes": [
+    "9/9 checks passed"
+   ],
+   "implementation_status": "poc",
+   "timeline": "2026",
+   "keywords": [
+    "momentum ai",
+    "momentum"
+   ],
+   "detail_level": "detailed",
+   "kind": "project",
+   "knowledge": [],
+   "not_documented": [],
+   "architecture": null,
+   "verified_by": "Resume",
+   "period": "historical",
+   "org_id": null,
+   "source_reference": "Resume › Projects › AI Proof-of-Concept Prototypes"
+  },
+  {
+   "project_id": "A_FUS_SCM_OCR",
+   "kind": "area",
+   "project_name": "Oracle Fusion SCM – OCR Integration Support",
+   "evidence_ids": [
+    "CUR_SCM_OCR"
+   ],
+   "domains": [
+    "scm",
+    "ocr",
+    "integration",
+    "fusion",
+    "fusion_tech"
+   ],
+   "org_id": "CUR",
+   "period": "current",
+   "organisation": "International hospital, Dubai",
+   "industry": "Healthcare",
+   "involvement": "Integration support (Oracle Fusion SCM)",
+   "role": "Supported the integration",
+   "project_type": "Integration support",
+   "business_problem": null,
+   "solution": "Meera supported an Oracle Fusion SCM integration involving OCR processing.",
+   "responsibilities": [],
+   "technologies": [
+    "Oracle Fusion SCM",
+    "OCR"
+   ],
+   "modules": [],
+   "business_impact": null,
+   "measurable_outcomes": [],
+   "implementation_status": "Supported (current role)",
+   "timeline": "Current role (Jun 2025 – present)",
+   "keywords": [
+    "ocr"
+   ],
+   "knowledge": [
+    "K_OCR",
+    "K_FUSION_SCM"
+   ],
+   "architecture": null,
+   "not_documented": [
+    "a full Fusion SCM implementation",
+    "the APIs, document types and architecture used",
+    "measured outcomes"
+   ],
+   "verified_by": "Confirmed by Meera, 13 Dec 2026",
+   "detail_level": "partial",
+   "source_reference": "Confirmed by Meera, 13 Dec 2026 (not in the resume text)"
+  },
+  {
+   "project_id": "A_EBS_SCM",
+   "kind": "area",
+   "project_name": "Oracle EBS – Supply Chain and Purchasing",
+   "evidence_ids": [
+    "EBS_SCM",
+    "HL_EBS",
+    "CONSULT"
+   ],
+   "domains": [
+    "scm",
+    "procurement",
+    "ebs",
+    "erp"
+   ],
+   "org_id": null,
+   "period": "historical",
+   "organisation": "Earlier Oracle EBS roles (global clients)",
+   "industry": null,
+   "involvement": "Oracle EBS implementation and support",
+   "role": "Worked on Oracle EBS implementations and support that included these modules; her module-level responsibilities aren't itemised",
+   "project_type": "Oracle EBS implementation and support",
+   "business_problem": null,
+   "solution": "Oracle EBS SCM, WIP and Purchasing were among the modules across her 4+ Oracle EBS implementations and 10+ support projects for global clients. As an Oracle Technical Consultant she also worked on EBS Procurement for clients in the UAE, US, India and Singapore.",
+   "responsibilities": [],
+   "technologies": [
+    "Oracle EBS SCM",
+    "WIP",
+    "Purchasing",
+    "Procurement"
+   ],
+   "modules": [
+    "SCM",
+    "WIP",
+    "Purchasing"
+   ],
+   "business_impact": null,
+   "measurable_outcomes": [],
+   "implementation_status": "Historical",
+   "timeline": "Earlier career (EBS years)",
+   "keywords": [
+    "ebs scm",
+    "ebs purchasing",
+    "ebs supply chain"
+   ],
+   "knowledge": [
+    "K_EBS_SCM",
+    "K_EBS_PO"
+   ],
+   "architecture": null,
+   "not_documented": [
+    "project names and clients",
+    "her module-level responsibilities",
+    "whether she led an end-to-end SCM implementation",
+    "outcomes"
+   ],
+   "verified_by": "Resume (Career Highlights, 2010–2012 role) and confirmed by Meera, 13 Dec 2026",
+   "detail_level": "partial",
+   "source_reference": "Confirmed by Meera, 13 Dec 2026; resume › Career Highlights › Oracle EBS lists SCM, WIP and Purchasing; Resume › Career Highlights › Oracle EBS; Resume › Professional Experience › Sep 2010 – May 2012"
+  },
+  {
+   "project_id": "A_OAC",
+   "kind": "area",
+   "project_name": "Enterprise Analytics – Oracle Analytics Cloud",
+   "evidence_ids": [
+    "CUR_OAC",
+    "CUR_APPS"
+   ],
+   "domains": [
+    "oac",
+    "analytics"
+   ],
+   "org_id": "CUR",
+   "period": "current",
+   "organisation": "International hospital, Dubai",
+   "industry": "Healthcare",
+   "involvement": "Analytics and reporting",
+   "role": "Built dashboards and reports",
+   "project_type": "Analytics",
+   "business_problem": null,
+   "solution": "Meera works with Oracle Analytics Cloud in her current role. Her resume lists 10+ OAC and Power BI dashboards (attrition, leave, recruitment, overtime, headcount) and BIP/OTBI reports for the C-suite.",
+   "responsibilities": [],
+   "technologies": [
+    "Oracle Analytics Cloud",
+    "BIP",
+    "OTBI"
+   ],
+   "modules": [],
+   "business_impact": null,
+   "measurable_outcomes": [],
+   "implementation_status": "Current",
+   "timeline": "Current role (Jun 2025 – present)",
+   "keywords": [
+    "oracle analytics cloud"
+   ],
+   "knowledge": [
+    "K_OAC"
+   ],
+   "architecture": null,
+   "not_documented": [
+    "dashboard names, data sources and measured benefits"
+   ],
+   "verified_by": "Resume and confirmed by Meera, 13 Dec 2026",
+   "detail_level": "partial",
+   "source_reference": "Confirmed by Meera, 13 Dec 2026; resume › current role › Apps & Dashboards mentions OAC dashboards; Resume › Professional Experience › current role › Apps & Dashboards"
+  },
+  {
+   "project_id": "A_PBI",
+   "kind": "area",
+   "project_name": "Business Intelligence – Microsoft Power BI",
+   "evidence_ids": [
+    "UTIL_PBI",
+    "UTIL"
+   ],
+   "domains": [
+    "powerbi",
+    "analytics"
+   ],
+   "org_id": "UTIL",
+   "period": "historical",
+   "organisation": "Water company, Dubai",
+   "industry": "Utilities",
+   "involvement": "HR analytics and dashboards",
+   "role": "Developed the dashboards",
+   "project_type": "Business intelligence",
+   "business_problem": null,
+   "solution": "In her utilities role, Meera developed Power BI dashboards covering attrition, leave forecasting and turnover, applied Python algorithms, and created OTBI reports and recruitment analytics.",
+   "responsibilities": [],
+   "technologies": [
+    "Microsoft Power BI",
+    "Python",
+    "OTBI"
+   ],
+   "modules": [],
+   "business_impact": null,
+   "measurable_outcomes": [],
+   "implementation_status": "Delivered",
+   "timeline": "Feb 2021 – Mar 2025",
+   "keywords": [
+    "power bi"
+   ],
+   "knowledge": [
+    "K_PBI"
+   ],
+   "architecture": null,
+   "not_documented": [
+    "dashboard names, KPIs, data sources and financial benefits"
+   ],
+   "verified_by": "Resume and confirmed by Meera, 13 Dec 2026",
+   "detail_level": "partial",
+   "source_reference": "Confirmed by Meera, 13 Dec 2026; resume › utilities role › HR Analytics mentions Power BI dashboards; Resume › Professional Experience › Feb 2021 – Mar 2025 (utilities)"
+  },
+  {
+   "project_id": "A_EBS_FIN",
+   "kind": "area",
+   "project_name": "Oracle EBS – Finance (technical)",
+   "evidence_ids": [
+    "CONSULT",
+    "ITSERV",
+    "HL_EBS"
+   ],
+   "domains": [
+    "finance",
+    "ebs"
+   ],
+   "org_id": null,
+   "period": "historical",
+   "organisation": "Earlier Oracle EBS roles",
+   "industry": null,
+   "involvement": "Technical (reports, PL/SQL, migrations)",
+   "role": "Oracle Technical Consultant",
+   "project_type": "Oracle EBS technical work",
+   "business_problem": null,
+   "solution": "As an Oracle Technical Consultant (2010–2012), Meera worked on EBS Finance, HRMS, Payroll and Procurement for clients in the UAE, US, India and Singapore, including an R11.5.10 to R12.1 report migration. Earlier (2006–2010) she built EBS Finance/HR reports and PL/SQL and handled SIT/UAT and data conversions.",
+   "responsibilities": [],
+   "technologies": [
+    "Oracle EBS Finance",
+    "PL/SQL",
+    "Reports"
+   ],
+   "modules": [
+    "Finance"
+   ],
+   "business_impact": null,
+   "measurable_outcomes": [],
+   "implementation_status": "Historical",
+   "timeline": "2006 – 2012",
+   "keywords": [
+    "ebs finance"
+   ],
+   "knowledge": [
+    "K_EBS_FIN"
+   ],
+   "architecture": null,
+   "not_documented": [
+    "Oracle Fusion Financials work",
+    "functional finance ownership",
+    "client and project names"
+   ],
+   "verified_by": "Resume",
+   "detail_level": "partial",
+   "source_reference": "Resume › Professional Experience › Sep 2010 – May 2012; Resume › Professional Experience › Aug 2006 – Aug 2010; Resume › Career Highlights › Oracle EBS"
+  },
+  {
+   "project_id": "A_FUS_TECH",
+   "kind": "area",
+   "project_name": "Oracle Fusion – Technical Integrations and Extensions",
+   "evidence_ids": [
+    "CUR_GOV",
+    "UTIL",
+    "CUR_SCM_OCR",
+    "CUR_APPS",
+    "CUR_REDWOOD",
+    "CUR_HCM",
+    "CUR_AI"
+   ],
+   "domains": [
+    "fusion_tech"
+   ],
+   "org_id": null,
+   "period": "current and previous Fusion roles",
+   "organisation": "Healthcare (current) and utilities (2021–2025)",
+   "industry": null,
+   "involvement": "Technical design and development",
+   "role": "Designed and built the items listed",
+   "project_type": "Oracle Fusion technical",
+   "business_problem": null,
+   "groups": [
+    [
+     "Integrations",
+     [
+      [
+       "Designed an OIC architecture connecting Fusion with biometric systems, SharePoint and Azure Functions.",
+       "CUR_GOV"
+      ],
+      [
+       "Built OIC services for COSEC biometric/SAP integration.",
+       "UTIL"
+      ],
+      [
+       "Supported an Oracle Fusion SCM integration involving OCR processing.",
+       "CUR_SCM_OCR"
+      ]
+     ],
+     "K_OIC"
+    ],
+    [
+     "Extensions and apps",
+     [
+      [
+       "Built a Permission Log app on EFF (PER_PERSON_EIT_EFF) with a VBCS front-end via the workersEFF REST API, plus clinical staffing and Symptoms Analysis apps.",
+       "CUR_APPS"
+      ],
+      [
+       "Developed VBCS and APEX customisations and notifications.",
+       "UTIL"
+      ],
+      [
+       "Fixed Redwood and VB Studio defects during the Redwood migration (for example a VB Studio canvas failure after the 26A patch).",
+       "CUR_REDWOOD"
+      ]
+     ],
+     "K_VBCS"
+    ],
+    [
+     "Reporting",
+     [
+      [
+       "Designed an AI Agent Studio-powered VBCS HR dashboard using BIP Person and Absence reports as REST sources, with no OAC licence, and built BIP/OTBI reports for the C-suite.",
+       "CUR_APPS"
+      ]
+     ],
+     "K_BIP"
+    ],
+    [
+     "Data loads",
+     [
+      [
+       "Ran HDL loads for learning, performance ratings, visa/permits and department managers, with data governance across 5+ HDL load cycles.",
+       "CUR_HCM"
+      ],
+      [
+       "Built HDL/PBL uploads.",
+       "UTIL"
+      ]
+     ],
+     "K_HDL"
+    ],
+    [
+     "Rules and automation",
+     [
+      [
+       "Developed fast formulas.",
+       "UTIL"
+      ],
+      [
+       "Resolved BPM approval routing (OR/AND rules).",
+       "CUR_HCM"
+      ],
+      [
+       "Debugged AI agent workflows via exported .wf JSON.",
+       "CUR_AI"
+      ]
+     ],
+     "K_FF"
+    ]
+   ],
+   "solution": "Integrations (OIC), extensions (VBCS, APEX, Redwood), reporting (BIP, OTBI), data loads (HDL/PBL) and rules (Fast Formula, BPM) in her Oracle Fusion roles.",
+   "responsibilities": [],
+   "technologies": [
+    "OIC",
+    "VBCS / VB Studio",
+    "REST",
+    "BIP",
+    "OTBI",
+    "HDL/PBL",
+    "Fast Formula",
+    "APEX",
+    "Redwood"
+   ],
+   "modules": [],
+   "business_impact": null,
+   "measurable_outcomes": [],
+   "implementation_status": "Delivered",
+   "timeline": "2021 – present",
+   "keywords": [
+    "fusion technical",
+    "technical expertise"
+   ],
+   "knowledge": [
+    "K_FUSION_ARCH"
+   ],
+   "architecture": null,
+   "not_documented": [],
+   "verified_by": "Resume and confirmed by Meera, 13 Dec 2026",
+   "detail_level": "detailed",
+   "source_reference": "Resume › Professional Experience › current role › Integration & Governance; AI & Application Governance; Resume › Professional Experience › Feb 2021 – Mar 2025 (utilities); Confirmed by Meera, 13 Dec 2026 (not in the resume text); Resume › Professional Experience › current role › Apps & Dashboards; Resume › Professional Experience › current role › Redwood UX Migration; Resume › Professional Experience › current role › HCM 360° Modules & Support; Resume › Professional Experience › current role › AI Agents (Oracle AI Agent Studio)"
+  }
+ ],
+ "knowledge": {
+  "K_FUSION_SCM": {
+   "title": "Oracle Fusion Cloud SCM",
+   "summary": "Oracle's cloud suite for supply chain processes such as inventory, order fulfilment, procurement-related logistics and manufacturing. It exchanges data with other systems through REST services, file-based data import and integration patterns described in Oracle's SCM integration playbooks.",
+   "source": "https://docs.oracle.com/en/cloud/saas/supply-chain-and-manufacturing/26d/faips/integration-playbooks-for-scm.pdf",
+   "layer": "B (general product knowledge, not Meera's experience)"
+  },
+  "K_EBS_SCM": {
+   "title": "Oracle E-Business Suite SCM",
+   "summary": "The supply chain modules of Oracle E-Business Suite, such as Purchasing, Inventory, Order Management and Work in Process (WIP), which run integrated flows like procure-to-pay and order-to-cash on premises.",
+   "source": "https://docs.oracle.com/cd/E26401_01/nav/scm.htm",
+   "layer": "B (general product knowledge, not Meera's experience)"
+  },
+  "K_EBS_PO": {
+   "title": "Oracle Purchasing (EBS)",
+   "summary": "Manages requisitions, purchase orders, approvals and receiving, and passes purchase and receipt data to Payables for invoice matching.",
+   "source": "https://docs.oracle.com/cd/E26401_01/doc.122/e48931.pdf",
+   "layer": "B (general product knowledge, not Meera's experience)"
+  },
+  "K_FUSION_PROC": {
+   "title": "Oracle Fusion Cloud Procurement",
+   "summary": "Cloud procurement covering requisitions, purchase orders, supplier management and sourcing, with configurable approvals.",
+   "source": "https://docs.oracle.com/en/cloud/saas/procurement/26d/oaprc/using-procurement.pdf",
+   "layer": "B (general product knowledge, not Meera's experience)"
+  },
+  "K_INV": {
+   "title": "Oracle Inventory (EBS)",
+   "summary": "Defines items and inventory organisations and tracks on-hand quantities, stock locations and material transactions.",
+   "source": "https://docs.oracle.com/cd/E26401_01/doc.122/e48820.pdf",
+   "layer": "B (general product knowledge, not Meera's experience)"
+  },
+  "K_OM": {
+   "title": "Oracle Order Management (EBS)",
+   "summary": "Captures sales orders and manages them through booking, shipping and invoicing (order to cash).",
+   "source": "https://docs.oracle.com/cd/E26401_01/doc.122/e48843.pdf",
+   "layer": "B (general product knowledge, not Meera's experience)"
+  },
+  "K_FUSION_FIN": {
+   "title": "Oracle Fusion Cloud Financials",
+   "summary": "Cloud financials covering General Ledger, Payables, Receivables, Assets and Cash Management.",
+   "source": "https://docs.oracle.com/en/cloud/saas/financials/26d/facsf/getting-started-with-your-financials-implementation.pdf",
+   "layer": "B (general product knowledge, not Meera's experience)"
+  },
+  "K_EBS_FIN": {
+   "title": "Oracle E-Business Suite Financials",
+   "summary": "The finance modules of Oracle E-Business Suite, such as General Ledger and Payables, with standard reports that organisations often extend with custom reports and PL/SQL.",
+   "source": "https://docs.oracle.com/cd/E26401_01/nav/financials.htm",
+   "layer": "B (general product knowledge, not Meera's experience)"
+  },
+  "K_FUSION_HCM": {
+   "title": "Oracle Fusion Cloud HCM",
+   "summary": "Oracle's cloud HR suite covering Core HR, Payroll, Absence, Talent, Learning and Recruiting, with REST APIs, HCM Data Loader and reporting tools for integration and extension.",
+   "source": "https://docs.oracle.com/en/cloud/saas/human-resources/api.html",
+   "layer": "B (general product knowledge, not Meera's experience)"
+  },
+  "K_FUSION_ARCH": {
+   "title": "Oracle Fusion technical architecture",
+   "summary": "Oracle Fusion Applications are SaaS, so they are extended without changing Oracle's code: Visual Builder Studio for Redwood pages and apps, Oracle Integration for integrations, REST and SOAP services for system-to-system calls, BI Publisher and OTBI for reporting, and HDL or FBDI for bulk data.",
+   "source": "https://docs.oracle.com/cd/G24923_01/trans/G17917-01/extending-redwood-applications-for-hcm-and-scm-using-visual-builder-studio.pdf",
+   "layer": "B (general product knowledge, not Meera's experience)"
+  },
+  "K_OIC": {
+   "title": "Oracle Integration (OIC)",
+   "summary": "Oracle's integration platform, with prebuilt adapters (including Oracle Fusion applications), orchestration, scheduling and monitoring for connecting cloud and on-premises systems.",
+   "source": "https://docs.oracle.com/en/cloud/paas/application-integration/int-get-started/getting-started-oracle-integration-3.pdf",
+   "layer": "B (general product knowledge, not Meera's experience)"
+  },
+  "K_API": {
+   "title": "REST and SOAP APIs in Oracle Fusion",
+   "summary": "Oracle Fusion exposes REST resources and SOAP web services so other systems and extensions can read and update business objects such as workers and their extensible flexfields.",
+   "source": "https://docs.oracle.com/en/cloud/saas/human-resources/farws/Quick_Start.html",
+   "layer": "B (general product knowledge, not Meera's experience)"
+  },
+  "K_BIP": {
+   "title": "BI Publisher (Oracle Analytics Publisher)",
+   "summary": "Produces formatted, pixel-perfect reports and documents from Fusion data, on demand or scheduled; reports can also serve data to other applications.",
+   "source": "https://docs.oracle.com/en/cloud/saas/otbi/otbi-pub-design/index.html",
+   "layer": "B (general product knowledge, not Meera's experience)"
+  },
+  "K_OTBI": {
+   "title": "Oracle Transactional Business Intelligence (OTBI)",
+   "summary": "Self-service, real-time analyses and dashboards built directly on Fusion transactional data through subject areas, respecting application security.",
+   "source": "https://docs.oracle.com/en/cloud/saas/human-resources/fahca/administering-analytics-and-reports-for-hcm.pdf",
+   "layer": "B (general product knowledge, not Meera's experience)"
+  },
+  "K_HDL": {
+   "title": "HCM Data Loader (HDL)",
+   "summary": "Bulk loads and updates HCM data into Oracle Fusion from structured files, manually or automated.",
+   "source": "https://docs.oracle.com/en/cloud/saas/human-resources/fahdl/hcm-data-loader.pdf",
+   "layer": "B (general product knowledge, not Meera's experience)"
+  },
+  "K_FBDI": {
+   "title": "File-Based Data Import (FBDI)",
+   "summary": "Template-based bulk import of ERP, SCM and procurement data into Oracle Fusion through scheduled import processes.",
+   "source": "https://docs.oracle.com/en/cloud/saas/supply-chain-and-manufacturing/26d/oefsc/index.html",
+   "layer": "B (general product knowledge, not Meera's experience)"
+  },
+  "K_ADF": {
+   "title": "Oracle ADF",
+   "summary": "Oracle's Java EE application framework; the classic (pre-Redwood) Oracle Fusion Applications user interface is built on it.",
+   "source": "https://docs.oracle.com/en/middleware/developer-tools/adf/12.2.1.4/concepts/overview-oracle-adf.html",
+   "layer": "B (general product knowledge, not Meera's experience)"
+  },
+  "K_VBCS": {
+   "title": "Visual Builder (VBCS / VB Studio)",
+   "summary": "Oracle's low-code tool for building web apps and for extending Redwood pages in Oracle Fusion; apps typically call Fusion through REST.",
+   "source": "https://docs.oracle.com/cd/G24923_01/trans/G17917-01/extending-redwood-applications-for-hcm-and-scm-using-visual-builder-studio.pdf",
+   "layer": "B (general product knowledge, not Meera's experience)"
+  },
+  "K_REDWOOD": {
+   "title": "Oracle Redwood",
+   "summary": "Oracle's current user experience for Fusion Applications; HCM pages move from the classic UI to Redwood in phases and are extended with Visual Builder Studio.",
+   "source": "https://docs.oracle.com/en/cloud/saas/human-resources/rwhcm/how-do-i-adopt-redwood-for-hcm.pdf",
+   "layer": "B (general product knowledge, not Meera's experience)"
+  },
+  "K_FF": {
+   "title": "Fast Formula",
+   "summary": "Oracle's formula language for business rules in payroll, absence, eligibility and validations, changed by configuration rather than code.",
+   "source": "https://docs.oracle.com/en/cloud/saas/human-resources/oapff/administering-fast-formulas.pdf",
+   "layer": "B (general product knowledge, not Meera's experience)"
+  },
+  "K_OAC": {
+   "title": "Oracle Analytics Cloud (OAC)",
+   "summary": "Oracle's cloud analytics platform for governed data models, self-service visualisation, dashboards and built-in machine learning across Oracle and non-Oracle data.",
+   "source": "https://docs.oracle.com/en/cloud/paas/analytics-cloud/acsgs/features-oracle-analytics-cloud.html",
+   "layer": "B (general product knowledge, not Meera's experience)"
+  },
+  "K_PBI": {
+   "title": "Microsoft Power BI",
+   "summary": "Microsoft's business intelligence platform: connect to and model data, build interactive reports and dashboards in Power BI Desktop, and share them through the Power BI service.",
+   "source": "https://learn.microsoft.com/en-us/power-bi/fundamentals/power-bi-overview",
+   "layer": "B (general product knowledge, not Meera's experience)"
+  },
+  "K_OCR": {
+   "title": "OCR and document processing",
+   "summary": "OCR turns scanned or PDF business documents into machine-readable text; document-processing services add classification and key-value extraction, so an integration can validate the data and pass it to the ERP instead of staff keying it in. Oracle offers this through OCI Document Understanding (also callable from Oracle Integration) and, for supplier invoices in Fusion Payables, Intelligent Document Recognition.",
+   "source": "https://docs.oracle.com/en-us/iaas/Content/document-understanding/using/overview.htm",
+   "layer": "B (general product knowledge, not Meera's experience)"
+  },
+  "K_INTEG": {
+   "title": "Enterprise application integration",
+   "summary": "Connecting ERP and HCM with other systems through adapters, APIs and file loads, with scheduling, error handling and monitoring, so data is entered once and flows between systems.",
+   "source": "https://docs.oracle.com/en/cloud/paas/application-integration/integrations-user/integrations.html",
+   "layer": "B (general product knowledge, not Meera's experience)"
+  }
+ },
+ "orgHashes": {
+  "f24f5cbf": "CUR",
+  "55069ff9": "CUR",
+  "8335e58a": "CUR",
+  "cf33333c": "CUR",
+  "8d918e4a": "CUR",
+  "064817bf": "UTIL",
+  "e6a2fab6": "UTIL",
+  "b2bbce28": "UTIL",
+  "9d0c236a": "UTIL",
+  "ad0984cb": "UTIL",
+  "31b34141": "AIRLINE",
+  "e6ca32e4": "AIRLINE",
+  "a8e1607f": "AIRLINE",
+  "9baa735e": "AIRPORT",
+  "4a20d199": "AIRPORT",
+  "e33dd749": "AIRPORT",
+  "4dcc00be": "FREEZONE",
+  "9b9b505f": "FREEZONE",
+  "79ab0f5b": "FREEZONE",
+  "6eca76ae": "CONSULT",
+  "40e315be": "CONSULT",
+  "5473dd70": "ITSERV",
+  "27a32d19": "ITSERV",
+  "ac17e021": "ITSERV"
+ }
 }

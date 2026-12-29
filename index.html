@@ -631,7 +631,7 @@ footer {
     <p class="hero-avail reveal"><span class="hero-dot" aria-hidden="true"></span>Available from April 2027 for senior hands-on and director-level roles in Dubai</p>
     <div class="hero-ctas reveal">
       <a href="#contact" class="btn btn-primary">Contact me</a>
-      <a href="./Meera_Annadurai_CV.pdf" id="cv-btn" class="btn btn-secondary" download hidden>Download CV</a>
+      <a href="mailto:meera2k10@gmail.com?subject=CV%20request&amp;body=Hello%20Meera%2C%0A%0APlease%20send%20me%20your%20CV.%0A%0AName%3A%0ACompany%3A%0ARole%3A%0A" id="cv-btn" class="btn btn-secondary">Request my CV</a>
       <a href="./ai-agents.html" class="btn btn-secondary">See my AI agents</a>
     </div>
     <ul class="hero-proof reveal">
@@ -641,10 +641,6 @@ footer {
     </ul>
   </div>
 </section>
-<script>
-/* Shows the CV button only when the PDF has been uploaded next to this page. */
-fetch('./Meera_Annadurai_CV.pdf',{method:'HEAD'}).then(function(r){if(r.ok)document.getElementById('cv-btn').hidden=false;}).catch(function(){});
-</script>
 
 <!-- ─── ABOUT ─────────────────────────────────────── -->
 <section class="section" id="about">

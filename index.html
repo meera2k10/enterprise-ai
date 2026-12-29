@@ -590,6 +590,16 @@ footer {
 .hero-proof span{display:block;color:#b3a99d;font-size:.88rem;line-height:1.5;margin-top:.25rem}
 @media (max-width:640px){.hero-proof{grid-template-columns:1fr;gap:1rem;margin-top:2.2rem}}
 </style>
+<style id="ai-exp-css">
+.ai-exp summary{list-style:none;cursor:pointer}.ai-exp summary::-webkit-details-marker{display:none}
+.ai-exp summary:focus-visible{outline:2px solid var(--teal);outline-offset:8px}
+.ai-exp .ai-tog .c,.ai-exp[open] .ai-tog .o{display:none}.ai-exp[open] .ai-tog .c{display:inline}
+.ai-meta .ai-tog span{all:unset}.ai-exp .ai-tog .c{display:none}.ai-exp[open] .ai-tog .c{display:inline}.ai-exp[open] .ai-tog .o{display:none}
+.ai-more{margin-top:1.4rem;padding-top:1.2rem;border-top:1px solid #d9d2c7;font-family:'IBM Plex Sans',sans-serif}
+.ai-more dl{margin:0}.ai-more dt{font-weight:600;font-size:.95rem}.ai-more dd{margin:.15rem 0 .95rem;font-size:.95rem;line-height:1.6;color:#5a5047}
+.ai-link{color:var(--teal);font-weight:600;font-size:.95rem;text-decoration:underline;text-underline-offset:3px}
+.ai-grid:has(.ai-exp[open]){align-items:start}
+</style>
 </head>
 <body>
 
@@ -746,7 +756,8 @@ footer {
     <h3 class="ai-group reveal">AI agents inside Oracle Fusion HCM</h3>
 
     <div class="ai-grid reveal">
-      <div class="ai-card">
+      <details class="ai-card ai-exp">
+        <summary>
         <p class="ai-card-label">RAG · Oracle HCM · Healthcare Sector</p>
         <h3>AI-Powered HR Self-Service Assistant</h3>
         <p>Architected and deployed an in-house RAG-based HR self-service assistant integrated with Oracle Fusion HCM data models in a large GCC healthcare environment. Reduced helpdesk inquiries by 40% in production — zero external tool dependency.</p>
@@ -755,10 +766,22 @@ footer {
           <span>RAG Architecture</span>
           <span>Fusion HCM Data</span>
           <span>40% Fewer Tickets</span>
+          <span class="live ai-tog"><span class="o">See details +</span><span class="c">Close −</span></span>
         </div>
-      </div>
+        </summary>
+        <div class="ai-more">
+          <dl>
+            <dt>What employees do</dt><dd>Ask an HR question in plain language instead of searching or asking HR.</dd>
+            <dt>How it answers</dt><dd>It looks up the approved HR content and replies only from that.</dd>
+            <dt>When it doesn't know</dt><dd>It is set up to say so and point the employee to HR.</dd>
+            <dt>My role</dt><dd>I designed the solution on Oracle Fusion HCM data.</dd>
+          </dl>
+          <a class="ai-link" href="./ai-agents.html">Read about the policy agent and what I learned →</a>
+        </div>
+      </details>
 
-      <div class="ai-card teal">
+      <details class="ai-card teal ai-exp">
+        <summary>
         <p class="ai-card-label">Oracle AI Agent Studio · Healthcare Sector</p>
         <h3>Oracle AI Agents Suite — 4 Live Agents</h3>
         <p>Deployed four Oracle AI Agents in production: <strong>Leave Assistant</strong> (absence queries and approvals), <strong>Policy RAG Agent</strong> (HR policy Q&amp;A), <strong>Workflow Agent</strong> (HCM process routing), and <strong>Workforce Operations Absence Analyst</strong>. All connected to live Fusion HCM without external tools.</p>
@@ -767,9 +790,19 @@ footer {
           <span>4 Agents</span>
           <span>AI Agent Studio</span>
           <span>No External Tools</span>
+          <span class="live ai-tog"><span class="o">See details +</span><span class="c">Close −</span></span>
         </div>
-      </div>
-
+        </summary>
+        <div class="ai-more">
+          <dl>
+            <dt>Leave Assistant</dt><dd>An employee asks for leave in plain language. The agent checks the leave type and dates, then submits only after the employee approves.</dd>
+            <dt>Policy RAG Agent</dt><dd>Answers HR policy questions from the documents attached to it, and points to HR when there is no answer.</dd>
+            <dt>Workflow Agent</dt><dd>Routes HCM processes.</dd>
+            <dt>Workforce Operations Absence Analyst</dt><dd>Managers ask about a team member and see current leave balances, with how each balance is built.</dd>
+          </dl>
+          <a class="ai-link" href="./ai-agents.html">See the agents, rollout steps and fixes →</a>
+        </div>
+      </details>
     </div>
 
     <div class="ai-grid reveal" style="margin-top:1.5rem">

@@ -64,7 +64,7 @@
    "id": "CUR_AI",
    "type": "achieve",
    "label": "AI agents & RAG HR assistant\n(-40% help-desk inquiries)",
-   "fact": "Architected a RAG-based HR self-service assistant on Fusion HCM data, cutting help-desk inquiries by 40%. Deployed production Oracle AI Agent Studio agents (Leave Assistant, Workforce Operations Absence Analyst, Policy RAG, Workflow Agent) and built custom 26C agents for Recruitment candidate screening and clinical staffing (physician/nurse position, location, absence). Debugged agent workflows via exported .wf JSON and led business-user enablement demos.",
+   "fact": "Architected a RAG-based HR self-service assistant on Fusion HCM data, cutting help-desk inquiries by 40%. Deployed production Oracle AI Agent Studio agents (18 across Absence, Payroll and compensation, Goals and talent, Recruiting and Core HR, such as Time Off, Leave and Absence Analyst, Payslip Analyst and Applicant Screening) and built custom 26C agents for Recruitment candidate screening and clinical staffing (physician/nurse position, location, absence). Debugged agent workflows via exported .wf JSON and led business-user enablement demos.",
    "ref": "Resume › Professional Experience › current role › AI Agents (Oracle AI Agent Studio)",
    "domains": [
     "ai_agents",
@@ -1349,7 +1349,7 @@
    "role": "Deployed the production agents and built the custom agents; set up role-based access for module-wise AI agents",
    "project_type": "AI in production",
    "business_problem": null,
-   "solution": "Production agents: Leave Assistant, Workforce Operations Absence Analyst, Policy RAG, Workflow Agent. Custom 26C agents built for Recruitment candidate screening and clinical staffing (physician/nurse position, location, absence)",
+   "solution": "Production agents: 18 across Absence, Payroll and compensation, Goals and talent, Recruiting and Core HR, such as Time Off, Leave and Absence Analyst, Payslip Analyst and Applicant Screening. Custom 26C agents built for Recruitment candidate screening and clinical staffing (physician/nurse position, location, absence)",
    "responsibilities": [
     "Deployment",
     "Debugging agent workflows via exported .wf JSON",
@@ -1366,7 +1366,7 @@
    ],
    "business_impact": null,
    "measurable_outcomes": [],
-   "implementation_status": "production (the four named agents); custom 26C agents built (production status not stated)",
+   "implementation_status": "production (the 18 agents); custom 26C agents built (production status not stated)",
    "timeline": "Current role (Jun 2025 – present)",
    "keywords": [
     "agent studio",

@@ -17,7 +17,7 @@
    "id": "MEERA",
    "type": "person",
    "label": "MeeraMaheswari Annadurai",
-   "fact": "Enterprise applications and AI Innovation Practitioner with 18+ years delivering Oracle Fusion Cloud and EBS programmes in the UAE across healthcare, aviation, utilities and free-zone organisations. Based in Dubai, UAE. Available from April 2027 for senior hands-on and director-level roles in Dubai.",
+   "fact": "Enterprise applications and AI Innovation Practitioner with 18+ years in IT and 15+ in Oracle Fusion Cloud and EBS, delivering programmes in the UAE across healthcare, aviation, utilities and free-zone organisations. Based in Dubai, UAE. Available from April 2027 for senior hands-on and director-level roles in Dubai.",
    "ref": "Resume › Professional Summary",
    "domains": [
     "transformation"
@@ -63,8 +63,8 @@
   {
    "id": "CUR_AI",
    "type": "achieve",
-   "label": "AI agents & RAG HR assistant\n(-40% help-desk inquiries)",
-   "fact": "Architected a RAG-based HR self-service assistant on Fusion HCM data, cutting help-desk inquiries by 40%. Deployed production Oracle AI Agent Studio agents (18 across Absence, Payroll and compensation, Goals and talent, Recruiting and Core HR, such as Time Off, Leave and Absence Analyst, Payslip Analyst and Applicant Screening) and built custom 26C agents for Recruitment candidate screening and clinical staffing (physician/nurse position, location, absence). Debugged agent workflows via exported .wf JSON and led business-user enablement demos.",
+   "label": "AI agents & RAG HR assistant",
+   "fact": "Architected a RAG-based HR self-service assistant on Fusion HCM data. Deployed production Oracle AI Agent Studio agents (18 across Absence, Payroll and compensation, Goals and talent, Recruiting and Core HR, such as Time Off, Leave and Absence Analyst, Payslip Analyst and Applicant Screening) and built custom 26C agents for Recruitment candidate screening and clinical staffing (physician/nurse position, location, absence). Debugged agent workflows via exported .wf JSON and led business-user enablement demos.",
    "ref": "Resume › Professional Experience › current role › AI Agents (Oracle AI Agent Studio)",
    "domains": [
     "ai_agents",
@@ -1295,7 +1295,7 @@
    "industry": "Healthcare",
    "role": "Architected it",
    "project_type": "AI in production",
-   "business_problem": "HR help-desk inquiries",
+   "business_problem": "Routine HR questions from employees",
    "solution": "A RAG-based HR self-service assistant on Fusion HCM data",
    "responsibilities": [
     "Architecture"
@@ -1305,10 +1305,8 @@
     "Oracle Fusion HCM data"
    ],
    "modules": [],
-   "business_impact": "Cut help-desk inquiries by 40%",
-   "measurable_outcomes": [
-    "Help-desk inquiries down 40%"
-   ],
+   "business_impact": "Employees can ask HR questions in plain language",
+   "measurable_outcomes": [],
    "implementation_status": "production",
    "timeline": "Current role (Jun 2025 – present)",
    "keywords": [

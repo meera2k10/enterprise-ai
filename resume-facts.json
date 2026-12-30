@@ -10,14 +10,14 @@
   "email": "Meera2k10@gmail.com",
   "linkedin": "https://www.linkedin.com/in/meeraka/",
   "portfolio": "https://meera2k10.github.io/enterprise-ai",
-  "target_role": "Senior hands-on and director-level roles in Oracle Fusion HCM and enterprise AI, in Dubai. Available from April 2027."
+  "target_role": "Senior hands-on and director-level roles in Oracle Fusion HCM and enterprise AI, in Dubai."
  },
  "nodes": [
   {
    "id": "MEERA",
    "type": "person",
    "label": "MeeraMaheswari Annadurai",
-   "fact": "Enterprise applications and AI Innovation Practitioner with 18+ years in IT and 15+ in Oracle Fusion Cloud and EBS, delivering programmes in the UAE across healthcare, aviation, utilities and free-zone organisations. Based in Dubai, UAE. Available from April 2027 for senior hands-on and director-level roles in Dubai.",
+   "fact": "Enterprise applications and AI Innovation Practitioner with 18+ years in IT and 15+ in Oracle Fusion Cloud and EBS, delivering programmes in the UAE across healthcare, aviation, utilities and free-zone organisations. Based in Dubai, UAE. Open to senior hands-on and director-level roles in Dubai.",
    "ref": "Resume › Professional Summary",
    "domains": [
     "transformation"
